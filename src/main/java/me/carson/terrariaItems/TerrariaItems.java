@@ -23,6 +23,7 @@ import org.bukkit.entity.ItemDisplay;
 import org.bukkit.entity.Player;
 import org.bukkit.inventory.ItemStack;
 import org.bukkit.inventory.meta.ItemMeta;
+import org.bukkit.plugin.Plugin;
 import org.bukkit.plugin.java.JavaPlugin;
 
 import java.io.File;
@@ -87,9 +88,6 @@ public final class TerrariaItems extends JavaPlugin{
         new MobDeathListeners(this);
         new CustomCraftingListener(this);
 
-
-
-
         TICommand tiCommand = new TICommand(this);
         Objects.requireNonNull(getCommand("ti")).setExecutor(tiCommand);
         Objects.requireNonNull(getCommand("ti")).setTabCompleter(tiCommand);
@@ -101,6 +99,14 @@ public final class TerrariaItems extends JavaPlugin{
         StealthManager stealthManager=StealthManager.getInstance();
         stealthManager.startStealthRegen(this);
         stealthManager.startMovementChecks(this);
+
+
+        /*
+        try {
+            regroupMappings(this,ItemRegistry.getInstance().getRegistry());
+        } catch (IOException e) {
+            throw new RuntimeException(e);
+        }*/
     }
 
     @Override
@@ -126,14 +132,22 @@ public final class TerrariaItems extends JavaPlugin{
         }
     }
 
-    public static void regroupMappings(File in, File out, Collection<ItemStack> allItems) throws IOException {
-        // item_model -> base material, taken from the real stacks
+    public static void regroupMappings(Plugin plugin, Collection<ItemStack> allItems) throws IOException {
+        File in = new File(plugin.getDataFolder(), "terrariatextures.json");
+        if (!in.exists()) {
+            try { in.createNewFile(); } catch (IOException e) { e.printStackTrace(); }
+        }
+        File out = new File(plugin.getDataFolder(), "terrariatexturesmapping.json");
+        if (!in.exists()) {
+            try { in.createNewFile(); } catch (IOException e) { e.printStackTrace(); }
+        }
+
         Map<String, String> modelToMat = new HashMap<>();
         for (ItemStack item : allItems) {
             ItemMeta meta = item.getItemMeta();
             if (meta != null && meta.hasItemModel()) {
                 modelToMat.put(meta.getItemModel().toString(),
-                        item.getType().getKey().toString()); // "minecraft:iron_sword"
+                        item.getType().getKey().toString());
             }
         }
 
@@ -144,11 +158,7 @@ public final class TerrariaItems extends JavaPlugin{
         JsonObject regrouped = new JsonObject();
         for (JsonElement el : paper) {
             String model = el.getAsJsonObject().get("model").getAsString();
-            String mat = modelToMat.get(model);
-            if (mat == null) {
-                Bukkit.getLogger().warning("No item found for model " + model);
-                continue;
-            }
+            String mat = modelToMat.getOrDefault(model, "minecraft:iron_nugget");
             if (!regrouped.has(mat)) regrouped.add(mat, new JsonArray());
             regrouped.getAsJsonArray(mat).add(el);
         }

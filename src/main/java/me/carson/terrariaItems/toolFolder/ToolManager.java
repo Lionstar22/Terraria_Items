@@ -1,5 +1,6 @@
 package me.carson.terrariaItems.toolFolder;
 
+import me.carson.terrariaItems.handlers.ItemRegistry;
 import me.carson.terrariaItems.toolFolder.tools.*;
 import me.carson.terrariaItems.toolFolder.tools.crates.*;
 import me.carson.terrariaItems.toolFolder.tools.hooks.*;
@@ -24,6 +25,7 @@ public class ToolManager implements Listener {
     private final NamespacedKey toolKey;
     private static ToolManager instance;
     private final Plugin plugin;
+    private final ItemRegistry itemRegistry=ItemRegistry.getInstance();
 
     public ToolManager(Plugin plugin) {
         this.plugin=plugin;
@@ -72,6 +74,8 @@ public class ToolManager implements Listener {
         toolList.put("AppleJuice",new AppleJuice(plugin));
         toolList.put("FruitSalad",new FruitSalad(plugin));
         toolList.put("MonsterLasagna",new MonsterLasagna(plugin));
+
+        itemRegistry.addFromTool(toolList);
     }
 
     public Tool getTool(ItemStack item){

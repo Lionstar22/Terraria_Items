@@ -1,6 +1,7 @@
 package me.carson.terrariaItems.accesoryFolder;
 
 import me.carson.terrariaItems.accesoryFolder.accessories.*;
+import me.carson.terrariaItems.handlers.ItemRegistry;
 import me.carson.terrariaItems.handlers.PlayerDataHandler;
 import org.bukkit.Bukkit;
 import org.bukkit.Material;
@@ -25,6 +26,7 @@ public class AccessoryManager implements Listener {
     private final PlayerDataHandler playerDataInstance = PlayerDataHandler.getInstance();
     private static AccessoryManager instance;
     protected final Plugin plugin;
+    private final ItemRegistry itemRegistry=ItemRegistry.getInstance();
 
     public AccessoryManager(Plugin plugin) {
         accessoryKey = new NamespacedKey(plugin, "custom_item_id");
@@ -109,6 +111,7 @@ public class AccessoryManager implements Listener {
         accessoryList.put("MagmaSkull",new MagmaSkull(plugin));
         accessoryList.put("MoltenSkullRose",new MoltenSkullRose(plugin));
 
+        itemRegistry.addFromAccessory(accessoryList);
         Bukkit.getPluginManager().registerEvents(this, plugin);
     }
 

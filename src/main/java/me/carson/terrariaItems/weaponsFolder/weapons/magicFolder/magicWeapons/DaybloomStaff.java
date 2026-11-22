@@ -10,7 +10,7 @@ import org.bukkit.plugin.Plugin;
 public class DaybloomStaff extends Magic {
 
     public DaybloomStaff(Plugin plugin) {
-        super(plugin,"daybloom_staff.name","#9696FF", Material.AMETHYST_SHARD,"daybloom_staff","DaybloomStaff",30,0.5f,1.5f,0.2f,40,5,"daybloom_staff.lore");
+        super(plugin,"daybloom_staff.name","#9696FF", Material.AMETHYST_SHARD,"daybloom_staff","DaybloomStaff",30,0.5f,1.5f,0.25f,40,5,"daybloom_staff.lore");
     }
 
     @Override

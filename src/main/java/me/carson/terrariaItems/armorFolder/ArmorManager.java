@@ -25,6 +25,7 @@ import me.carson.terrariaItems.armorFolder.armors.necroArmor.NecroHelmet;
 import me.carson.terrariaItems.armorFolder.armors.necroArmor.NecroLeggings;
 import me.carson.terrariaItems.armorFolder.armors.shadowArmor.*;
 import me.carson.terrariaItems.armorFolder.armors.timArmor.WizardHat;
+import me.carson.terrariaItems.handlers.ItemRegistry;
 import me.carson.terrariaItems.listeners.ArmorChangeEvent;
 import org.bukkit.Bukkit;
 import org.bukkit.GameRule;
@@ -46,7 +47,7 @@ public class ArmorManager implements Listener {
     private final NamespacedKey armorKey;
     protected final Plugin plugin;
     private static ArmorManager instance;
-
+    private final ItemRegistry itemRegistry=ItemRegistry.getInstance();
 
     public ArmorManager(Plugin plugin) {
         armorKey = new NamespacedKey(plugin, "custom_item_id");
@@ -96,6 +97,7 @@ public class ArmorManager implements Listener {
         armorList.put("DesertProwlerPants",new DesertProwlerPants(plugin));
         armorList.put("ForbiddenCirclet",new ForbiddenCirclet(plugin));
 
+        itemRegistry.addFromArmor(armorList);
         Bukkit.getPluginManager().registerEvents(this, plugin);
         Bukkit.getPluginManager().registerEvents(new MoltenHelmet(plugin), plugin);
         Bukkit.getPluginManager().registerEvents(new HallowedChestplate(plugin), plugin);
