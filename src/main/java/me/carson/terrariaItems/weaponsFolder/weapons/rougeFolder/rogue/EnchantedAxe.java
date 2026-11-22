@@ -1,14 +1,13 @@
-package me.carson.terrariaItems.weaponsFolder.weapons.rougeFolder.rouge;
+package me.carson.terrariaItems.weaponsFolder.weapons.rougeFolder.rogue;
 
 import me.carson.terrariaItems.projectilesFolder.rougeProjectiles.EnchantedAxeProjectile;
-import me.carson.terrariaItems.projectilesFolder.rougeProjectiles.IronFranciscaProjectile;
-import me.carson.terrariaItems.weaponsFolder.weapons.rougeFolder.Rouge;
+import me.carson.terrariaItems.weaponsFolder.weapons.rougeFolder.Rogue;
 import org.bukkit.Material;
 import org.bukkit.entity.Player;
 import org.bukkit.inventory.ItemStack;
 import org.bukkit.plugin.Plugin;
 
-public class EnchantedAxe extends Rouge {
+public class EnchantedAxe extends Rogue {
 
     public EnchantedAxe(Plugin plugin) {
         super(plugin,"enchanted_axe.name","#FFC896", Material.ARCHER_POTTERY_SHERD,"enchanted_axe","EnchantedAxe",0,1.2f,4,0,10,"enchanted_axe.lore");

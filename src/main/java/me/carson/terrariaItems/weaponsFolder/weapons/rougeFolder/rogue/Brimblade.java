@@ -1,15 +1,14 @@
-package me.carson.terrariaItems.weaponsFolder.weapons.rougeFolder.rouge;
+package me.carson.terrariaItems.weaponsFolder.weapons.rougeFolder.rogue;
 
-import me.carson.terrariaItems.projectilesFolder.rougeProjectiles.BlazingStarProjectile;
 import me.carson.terrariaItems.projectilesFolder.rougeProjectiles.BrimbladeProjectile;
 import me.carson.terrariaItems.projectilesFolder.rougeProjectiles.BrimstoneDart;
-import me.carson.terrariaItems.weaponsFolder.weapons.rougeFolder.Rouge;
+import me.carson.terrariaItems.weaponsFolder.weapons.rougeFolder.Rogue;
 import org.bukkit.Material;
 import org.bukkit.entity.Player;
 import org.bukkit.inventory.ItemStack;
 import org.bukkit.plugin.Plugin;
 
-public class Brimblade extends Rouge {
+public class Brimblade extends Rogue {
 
     public Brimblade(Plugin plugin) {
         super(plugin,"brimblade.name","#FF96FF", Material.SCRAPE_POTTERY_SHERD,"brimblade","Brimblade",10,0.9f,10,0,20,"brimblade.lore");

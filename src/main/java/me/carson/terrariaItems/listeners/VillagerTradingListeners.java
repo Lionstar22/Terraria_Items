@@ -15,7 +15,7 @@ import me.carson.terrariaItems.weaponsFolder.weapons.bowFolder.bows.PulseBow;
 import me.carson.terrariaItems.weaponsFolder.weapons.gunFolder.guns.Minishark;
 import me.carson.terrariaItems.weaponsFolder.weapons.gunFolder.guns.Shotgun;
 import me.carson.terrariaItems.weaponsFolder.weapons.meleeFolder.melee.SlapHand;
-import me.carson.terrariaItems.weaponsFolder.weapons.rougeFolder.rouge.Glaive;
+import me.carson.terrariaItems.weaponsFolder.weapons.rougeFolder.rogue.Glaive;
 import me.carson.terrariaItems.weaponsFolder.weapons.throwableFolder.throwablesFolder.Bomb;
 import me.carson.terrariaItems.weaponsFolder.weapons.throwableFolder.throwablesFolder.Dynamite;
 import me.carson.terrariaItems.weaponsFolder.weapons.throwableFolder.throwablesFolder.Grenade;

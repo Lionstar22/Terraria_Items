@@ -4,10 +4,7 @@ import me.carson.terrariaItems.weaponsFolder.weapons.magicFolder.Magic;
 import org.bukkit.*;
 import org.bukkit.damage.DamageSource;
 import org.bukkit.damage.DamageType;
-import org.bukkit.entity.Entity;
-import org.bukkit.entity.ItemDisplay;
-import org.bukkit.entity.LivingEntity;
-import org.bukkit.entity.Player;
+import org.bukkit.entity.*;
 import org.bukkit.inventory.ItemStack;
 import org.bukkit.plugin.Plugin;
 import org.bukkit.util.BoundingBox;
@@ -23,7 +20,7 @@ public class BrimroseStaff extends Magic {
     private record Node(Location loc, Vector dir) {}
 
     public BrimroseStaff(Plugin plugin) {
-        super(plugin,"brimrose_staff.name","#FF96FF", Material.AMETHYST_SHARD,"brimrose_staff","BrimroseStaff",7,0f,5,0,0,12,"brimrose_staff.lore");
+        super(plugin,"brimrose_staff.name","#FF96FF", Material.AMETHYST_SHARD,"brimrose_staff","BrimroseStaff",7,0f,7,0,0,12,"brimrose_staff.lore");
     }
 
     @Override
@@ -65,8 +62,14 @@ public class BrimroseStaff extends Magic {
     private void castLine(Player player,Location start,Location end){
         drawLine(player,start,end);
         for(LivingEntity entity:entitiesBetween(player,start,end,0.1)){
+            int temp= entity.getMaximumNoDamageTicks();
+            if(entity.getType()!= EntityType.PLAYER){
+                entity.setMaximumNoDamageTicks(0);
+            }
             DamageSource source = DamageSource.builder(DamageType.LIGHTNING_BOLT).withCausingEntity(player).withDirectEntity(player).build();
             entity.damage((damage),source);
+            entity.setMaximumNoDamageTicks(temp);
+
         }
     }
 

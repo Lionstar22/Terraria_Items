@@ -1,14 +1,13 @@
-package me.carson.terrariaItems.weaponsFolder.weapons.rougeFolder.rouge;
+package me.carson.terrariaItems.weaponsFolder.weapons.rougeFolder.rogue;
 
 import me.carson.terrariaItems.projectilesFolder.rougeProjectiles.BlazingStarProjectile;
-import me.carson.terrariaItems.projectilesFolder.rougeProjectiles.GlaiveProjectile;
-import me.carson.terrariaItems.weaponsFolder.weapons.rougeFolder.Rouge;
+import me.carson.terrariaItems.weaponsFolder.weapons.rougeFolder.Rogue;
 import org.bukkit.Material;
 import org.bukkit.entity.Player;
 import org.bukkit.inventory.ItemStack;
 import org.bukkit.plugin.Plugin;
 
-public class BlazingStar extends Rouge {
+public class BlazingStar extends Rogue {
 
     public BlazingStar(Plugin plugin) {
         super(plugin,"blazing_star.name","#FF9696", Material.SCRAPE_POTTERY_SHERD,"blazing_star","BlazingStarProjectile",15,0.9f,6,0,200,"blazing_star.lore");

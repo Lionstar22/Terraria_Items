@@ -5,16 +5,14 @@ import me.carson.terrariaItems.weaponsFolder.weapons.bowFolder.bows.*;
 import me.carson.terrariaItems.weaponsFolder.weapons.gunFolder.guns.*;
 import me.carson.terrariaItems.weaponsFolder.weapons.magicFolder.magicWeapons.*;
 import me.carson.terrariaItems.weaponsFolder.weapons.meleeFolder.melee.*;
-import me.carson.terrariaItems.weaponsFolder.weapons.rougeFolder.rouge.*;
+import me.carson.terrariaItems.weaponsFolder.weapons.rougeFolder.rogue.*;
 import me.carson.terrariaItems.weaponsFolder.weapons.throwableFolder.throwablesFolder.*;
 import org.bukkit.Bukkit;
 import org.bukkit.NamespacedKey;
-import org.bukkit.entity.LivingEntity;
 import org.bukkit.entity.Player;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.Listener;
 import org.bukkit.event.block.Action;
-import org.bukkit.event.entity.EntityDamageByEntityEvent;
 import org.bukkit.event.player.PlayerInteractEvent;
 import org.bukkit.inventory.ItemStack;
 import org.bukkit.persistence.PersistentDataType;
@@ -111,6 +109,7 @@ public class WeaponManager implements Listener {
         weaponList.put("Brimblade",new Brimblade(plugin));
         weaponList.put("InfernalKris",new InfernalKris(plugin));
         weaponList.put("AshenStalactite",new AshenStalactite(plugin));
+        weaponList.put("Crystalline",new Crystalline(plugin));
 
         itemRegistry.addFromWeapon(weaponList);
         Bukkit.getPluginManager().registerEvents(this, plugin);

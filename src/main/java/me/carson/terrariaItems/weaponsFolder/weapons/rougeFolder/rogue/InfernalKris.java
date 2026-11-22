@@ -1,14 +1,14 @@
-package me.carson.terrariaItems.weaponsFolder.weapons.rougeFolder.rouge;
+package me.carson.terrariaItems.weaponsFolder.weapons.rougeFolder.rogue;
 
 
 import me.carson.terrariaItems.projectilesFolder.rougeProjectiles.InfernalKrisProjectile;
-import me.carson.terrariaItems.weaponsFolder.weapons.rougeFolder.Rouge;
+import me.carson.terrariaItems.weaponsFolder.weapons.rougeFolder.Rogue;
 import org.bukkit.Material;
 import org.bukkit.entity.Player;
 import org.bukkit.inventory.ItemStack;
 import org.bukkit.plugin.Plugin;
 
-public class InfernalKris extends Rouge {
+public class InfernalKris extends Rogue {
 
     public InfernalKris(Plugin plugin) {
         super(plugin,"infernal_kris.name","#FFC896", Material.BLAZE_ROD,"infernal_kris","InfernalKris",10,0.8f,5,0,50,"infernal_kris.lore");

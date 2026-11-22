@@ -1,6 +1,5 @@
 package me.carson.terrariaItems.recipeManagers;
 
-import me.carson.terrariaItems.handlers.CustomRecipeDiscoverManager;
 import me.carson.terrariaItems.handlers.CustomRecipeManager;
 import me.carson.terrariaItems.materialsFolder.materials.*;
 import me.carson.terrariaItems.materialsFolder.materials.souls.SoulOfFright;
@@ -11,9 +10,8 @@ import me.carson.terrariaItems.weaponsFolder.weapons.bowFolder.bows.*;
 import me.carson.terrariaItems.weaponsFolder.weapons.gunFolder.guns.*;
 import me.carson.terrariaItems.weaponsFolder.weapons.magicFolder.magicWeapons.*;
 import me.carson.terrariaItems.weaponsFolder.weapons.meleeFolder.melee.*;
-import me.carson.terrariaItems.weaponsFolder.weapons.rougeFolder.rouge.*;
+import me.carson.terrariaItems.weaponsFolder.weapons.rougeFolder.rogue.*;
 import me.carson.terrariaItems.weaponsFolder.weapons.throwableFolder.throwablesFolder.*;
-import org.bukkit.Bukkit;
 import org.bukkit.Material;
 import org.bukkit.NamespacedKey;
 import org.bukkit.inventory.*;
@@ -98,6 +96,19 @@ public class WeaponRecipes {
         registerBrimroseStaffRecipe();
         registerInfernalKrisRecipe();
         registerBrimbladeRecipe();
+        registerCrystallineRecipe();
+    }
+
+    private void registerCrystallineRecipe(){
+        ItemStack item= Crystalline.getItem(plugin);
+        NamespacedKey key = new NamespacedKey(plugin, "pre_Crystalline");
+        ShapedRecipe recipe = new ShapedRecipe(key, item);
+        recipe.shape(" D ","DID","FFF");
+        recipe.setIngredient('D',new RecipeChoice.ExactChoice(new ItemStack(Material.DIAMOND)));
+        recipe.setIngredient('I',new RecipeChoice.ExactChoice(new ItemStack(Material.IRON_SWORD)));
+        recipe.setIngredient('F',new RecipeChoice.ExactChoice(FallenStar.getItem(plugin)));
+        recipe.setCategory(CraftingBookCategory.EQUIPMENT);
+        recipeManager.register(recipe);
     }
 
     private void registerBrimbladeRecipe(){

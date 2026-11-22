@@ -12,7 +12,7 @@ import me.carson.terrariaItems.weaponsFolder.weapons.gunFolder.guns.ClockworkAss
 import me.carson.terrariaItems.weaponsFolder.weapons.magicFolder.magicWeapons.LaserRifle;
 import me.carson.terrariaItems.weaponsFolder.weapons.magicFolder.magicWeapons.MagicDagger;
 import me.carson.terrariaItems.weaponsFolder.weapons.meleeFolder.melee.BreakerBlade;
-import me.carson.terrariaItems.weaponsFolder.weapons.rougeFolder.rouge.AshenStalactite;
+import me.carson.terrariaItems.weaponsFolder.weapons.rougeFolder.rogue.AshenStalactite;
 import me.carson.terrariaItems.weaponsFolder.weapons.throwableFolder.throwablesFolder.Bomb;
 import org.bukkit.Bukkit;
 import org.bukkit.Material;

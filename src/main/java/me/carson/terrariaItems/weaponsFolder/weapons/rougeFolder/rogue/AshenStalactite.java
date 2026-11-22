@@ -1,14 +1,13 @@
-package me.carson.terrariaItems.weaponsFolder.weapons.rougeFolder.rouge;
+package me.carson.terrariaItems.weaponsFolder.weapons.rougeFolder.rogue;
 
 import me.carson.terrariaItems.projectilesFolder.rougeProjectiles.AshenStalactiteProjectile;
-import me.carson.terrariaItems.projectilesFolder.rougeProjectiles.BlazingStarProjectile;
-import me.carson.terrariaItems.weaponsFolder.weapons.rougeFolder.Rouge;
+import me.carson.terrariaItems.weaponsFolder.weapons.rougeFolder.Rogue;
 import org.bukkit.Material;
 import org.bukkit.entity.Player;
 import org.bukkit.inventory.ItemStack;
 import org.bukkit.plugin.Plugin;
 
-public class AshenStalactite extends Rouge {
+public class AshenStalactite extends Rogue {
 
     public AshenStalactite(Plugin plugin) {
         super(plugin,"ashen_stalactite.name","#FFC896", Material.BLAZE_ROD,"ashen_stalactite","AshenStalactite",12,0.7f,6,0,25,"ashen_stalactite.lore");

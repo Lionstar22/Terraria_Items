@@ -1,14 +1,13 @@
-package me.carson.terrariaItems.weaponsFolder.weapons.rougeFolder.rouge;
+package me.carson.terrariaItems.weaponsFolder.weapons.rougeFolder.rogue;
 
 import me.carson.terrariaItems.projectilesFolder.rougeProjectiles.ExorcismProjectile;
-import me.carson.terrariaItems.projectilesFolder.rougeProjectiles.IronFranciscaProjectile;
-import me.carson.terrariaItems.weaponsFolder.weapons.rougeFolder.Rouge;
+import me.carson.terrariaItems.weaponsFolder.weapons.rougeFolder.Rogue;
 import org.bukkit.Material;
 import org.bukkit.entity.Player;
 import org.bukkit.inventory.ItemStack;
 import org.bukkit.plugin.Plugin;
 
-public class Exorcism extends Rouge {
+public class Exorcism extends Rogue {
 
     public Exorcism(Plugin plugin) {
         super(plugin,"exorcism.name","#D2A0FF", Material.BLADE_POTTERY_SHERD,"exorcism","Exorcism",10,1f,0,0,50,"exorcism.lore");

@@ -1,13 +1,13 @@
-package me.carson.terrariaItems.weaponsFolder.weapons.rougeFolder.rouge;
+package me.carson.terrariaItems.weaponsFolder.weapons.rougeFolder.rogue;
 
 import me.carson.terrariaItems.projectilesFolder.rougeProjectiles.GlaiveProjectile;
-import me.carson.terrariaItems.weaponsFolder.weapons.rougeFolder.Rouge;
+import me.carson.terrariaItems.weaponsFolder.weapons.rougeFolder.Rogue;
 import org.bukkit.Material;
 import org.bukkit.entity.Player;
 import org.bukkit.inventory.ItemStack;
 import org.bukkit.plugin.Plugin;
 
-public class Glaive extends Rouge {
+public class Glaive extends Rogue {
 
     public Glaive(Plugin plugin) {
         super(plugin,"glaive.name","#FFC896", Material.SCRAPE_POTTERY_SHERD,"glaive","Glaive",15,0.75f,3,0,150,"glaive.lore");

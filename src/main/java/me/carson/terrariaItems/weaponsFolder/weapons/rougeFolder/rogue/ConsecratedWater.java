@@ -1,13 +1,13 @@
-package me.carson.terrariaItems.weaponsFolder.weapons.rougeFolder.rouge;
+package me.carson.terrariaItems.weaponsFolder.weapons.rougeFolder.rogue;
 
 import me.carson.terrariaItems.projectilesFolder.rougeProjectiles.ConsecratedWaterProjectile;
-import me.carson.terrariaItems.weaponsFolder.weapons.rougeFolder.Rouge;
+import me.carson.terrariaItems.weaponsFolder.weapons.rougeFolder.Rogue;
 import org.bukkit.Material;
 import org.bukkit.entity.Player;
 import org.bukkit.inventory.ItemStack;
 import org.bukkit.plugin.Plugin;
 
-public class ConsecratedWater extends Rouge {
+public class ConsecratedWater extends Rogue {
 
     public ConsecratedWater(Plugin plugin) {
         super(plugin,"consecrated_water.name","#FF96FF", Material.BURN_POTTERY_SHERD,"consecrated_water","ConsecratedWater",20,1f,0,0,50,"consecrated_water.lore");

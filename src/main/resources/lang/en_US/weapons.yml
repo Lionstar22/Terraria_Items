@@ -440,21 +440,29 @@ brimblade:
   lore:
     - "&7Throws a blade that splits"
     - "&7on enemy hits"
-    - "&710 Rouge Damage"
+    - "&710 Rogue Damage"
     - "&5Stealth strikes launch a "
     - "&5barrage of brimstone darts"
 infernal_kris:
   name: "Infernal Kris"
   lore:
     - "&7Rapidly throws burning daggers"
-    - "&75 Rouge Damage"
+    - "&75 Rogue Damage"
     - "&5Stealth strikes exploding"
     - "&5when hitting walls"
 ashen_stalactite:
   name: "Ashen Stalactite"
   lore:
     - "&7Throws a small stalactite"
-    - "&76 Rouge Damage"
+    - "&76 Rogue Damage"
     - "&5Stealth strikes cause a more"
     - "&5damaging stalactite which crumbles"
     - "&5into damaging dust"
+crystalline:
+  name: "Crystalline"
+  lore:
+    - "&7Splits into several projectiles"
+    - "&7as it travels"
+    - "&74 Rogue Damage"
+    - "&5Stealth strikes make the"
+    - "&5blade split more"

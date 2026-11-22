@@ -1,13 +1,13 @@
-package me.carson.terrariaItems.weaponsFolder.weapons.rougeFolder.rouge;
+package me.carson.terrariaItems.weaponsFolder.weapons.rougeFolder.rogue;
 
 import me.carson.terrariaItems.projectilesFolder.rougeProjectiles.IronFranciscaProjectile;
-import me.carson.terrariaItems.weaponsFolder.weapons.rougeFolder.Rouge;
+import me.carson.terrariaItems.weaponsFolder.weapons.rougeFolder.Rogue;
 import org.bukkit.Material;
 import org.bukkit.entity.Player;
 import org.bukkit.inventory.ItemStack;
 import org.bukkit.plugin.Plugin;
 
-public class IronFrancisca extends Rouge {
+public class IronFrancisca extends Rogue {
 
     public IronFrancisca(Plugin plugin) {
         super(plugin,"iron_francisca.name","#9696FF", Material.SCRAPE_POTTERY_SHERD,"iron_francisca","IronFrancisca",10,1.2f,4,0,50,"iron_francisca.lore");
