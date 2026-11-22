@@ -18,9 +18,11 @@ import java.util.ArrayList;
 
 public class CrystallineProjectile extends RougeProjectiles {
 
-    private final double speed=0.7f;
-    private final int duration=8;
-    private final double spread=0.3;
+    private final double speed=0.6f;
+    private final int duration=32;
+    private final int breakDuration=10;
+    private final double gravStrength=0.04;
+    private final double spread=0.25;
 
     public CrystallineProjectile(Plugin plugin) {
         super(plugin, 4,  "crystalline", "CrystallineProjectile",0,0, DamageType.TRIDENT,null);
@@ -81,12 +83,18 @@ public class CrystallineProjectile extends RougeProjectiles {
 
             tick[0]++;
             if (tick[0] >= duration) {
-                splitCrystalline2(player,proj.getLocation(),direction[0],currentStealth,isStealth);
                 proj.remove();
                 task.cancel();
                 return;
             }
 
+            if (tick[0] == breakDuration) {
+                splitCrystalline2(player,proj.getLocation(),direction[0],currentStealth,isStealth);
+            }
+
+            if (tick[0] >= breakDuration) {
+                direction[0] = new Vector(direction[0].getX(), direction[0].getY() - gravStrength, direction[0].getZ());
+            }
 
             //block handling
             Location now = proj.getLocation();
@@ -130,7 +138,7 @@ public class CrystallineProjectile extends RougeProjectiles {
 
     private void splitCrystalline2(Player player, Location loc,Vector direction, double currentStealth,boolean isStealth){
         player.getWorld().playSound(loc, "terraria:frost_bolt_impact", 0.75F, 1.0F);
-        for (int i =0;i<4;i++){
+        for (int i =0;i<3;i++){
             createCrystallineProj2(player,loc,direction,currentStealth,isStealth);
         }
     }
@@ -175,13 +183,14 @@ public class CrystallineProjectile extends RougeProjectiles {
             }
 
             tick[0]++;
-            if (tick[0] >= duration) {
-                if(isStealth){
-                    splitCrystalline3(player,proj.getLocation(),direction[0],currentStealth);
-                }
+            if (tick[0] >= duration/2) {
                 proj.remove();
                 task.cancel();
                 return;
+            }
+
+            if(isStealth && tick[0] == breakDuration/2){
+                splitCrystalline3(player,proj.getLocation(),direction[0],currentStealth);
             }
 
             Location now = proj.getLocation();
@@ -225,7 +234,7 @@ public class CrystallineProjectile extends RougeProjectiles {
 
     private void splitCrystalline3(Player player, Location loc,Vector direction, double currentStealth){
         player.getWorld().playSound(loc, "terraria:frost_bolt_impact", 0.75F, 1.0F);
-        for (int i =0;i<4;i++){
+        for (int i =0;i<3;i++){
             createCrystallineProj3(player,loc,direction,currentStealth);
         }
     }
@@ -270,7 +279,7 @@ public class CrystallineProjectile extends RougeProjectiles {
             }
 
             tick[0]++;
-            if (tick[0] >= duration) {
+            if (tick[0] >= duration/4) {
                 proj.remove();
                 task.cancel();
                 return;
