@@ -16,6 +16,7 @@ public class DesecratedBubbleProjectile extends RougeProjectiles {
     @Override
     public void hitEntityEffect(LivingEntity entity, Player player) {
         entity.getWorld().playSound(entity.getLocation(), "terraria:bubble_pop", 2.0F, 1.0F);
+        debuffManager.getDebuff("Ichor").applyDebuff(entity,60);
     }
 
     @Override

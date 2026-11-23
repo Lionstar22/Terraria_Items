@@ -18,7 +18,7 @@ public class CausticBeam extends Projectile {
 
     @Override
     public void hitEntityEffect(LivingEntity entity, Player player) {
-        entity.addPotionEffect(new PotionEffect(PotionEffectType.POISON,50,1,false,true,true));
+        debuffManager.getDebuff("AcidVenom").applyDebuff(entity,20);
         entity.addPotionEffect(new PotionEffect(PotionEffectType.SLOWNESS,30,0,false,true,true));
     }
 

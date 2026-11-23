@@ -1,5 +1,6 @@
 package me.carson.terrariaItems.projectilesFolder;
 
+import me.carson.terrariaItems.debuffsFolder.DebuffManager;
 import org.bukkit.*;
 import org.bukkit.block.Biome;
 import org.bukkit.block.Block;
@@ -31,6 +32,7 @@ public abstract class Projectile implements Listener {
     protected final DamageType damageType;
     protected final Particle.DustOptions particle;
     protected final double homingDistance;
+    public final DebuffManager debuffManager=DebuffManager.getInstance();
 
     private static final Set<EntityType> excludedMobs = Set.of(EntityType.VILLAGER,EntityType.WOLF,EntityType.CAT,EntityType.PARROT,EntityType.WANDERING_TRADER);
 

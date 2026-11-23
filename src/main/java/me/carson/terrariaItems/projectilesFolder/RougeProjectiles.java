@@ -1,5 +1,6 @@
 package me.carson.terrariaItems.projectilesFolder;
 
+import me.carson.terrariaItems.debuffsFolder.DebuffManager;
 import me.carson.terrariaItems.handlers.PlayerDataHandler;
 import me.carson.terrariaItems.handlers.StealthManager;
 import me.carson.terrariaItems.projectilesFolder.rougeProjectiles.ConsecratedFlameProjectile;
@@ -40,6 +41,7 @@ public abstract class RougeProjectiles {
     private static final HashMap<UUID, ItemDisplay> axeMap = new HashMap<>();
     private static final HashMap<ItemDisplay, Boolean> axeMovingMap = new HashMap<>();
     private static final Set<EntityType> excludedMobs = Set.of(EntityType.VILLAGER,EntityType.WOLF,EntityType.CAT,EntityType.PARROT,EntityType.WANDERING_TRADER);
+    public final DebuffManager debuffManager=DebuffManager.getInstance();
 
     public RougeProjectiles(Plugin plugin, int damage, String texture, String id, int peirce, int bounces, DamageType damageType, Particle.DustOptions particle) {
         this.plugin = plugin;

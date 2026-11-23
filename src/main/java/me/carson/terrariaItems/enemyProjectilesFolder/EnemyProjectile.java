@@ -1,5 +1,6 @@
 package me.carson.terrariaItems.enemyProjectilesFolder;
 
+import me.carson.terrariaItems.accesoryFolder.AccessoryManager;
 import me.carson.terrariaItems.debuffsFolder.DebuffManager;
 import org.bukkit.*;
 import org.bukkit.block.Block;

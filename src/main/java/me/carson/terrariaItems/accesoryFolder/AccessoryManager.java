@@ -187,12 +187,12 @@ public class AccessoryManager implements Listener {
     }
 
     public Boolean hasAccessory(Player player,String id){
-        List<ItemStack> list=playerDataInstance.getInventory(player.getUniqueId());
-        if(list.isEmpty()){return false;}
-        for(ItemStack item:list){
-            String accessoryId= item.getItemMeta().getPersistentDataContainer().get(accessoryKey, PersistentDataType.STRING);
-            if(accessoryId==null){continue;}
-            if(accessoryId.equals(id)){return true;}
+        List<ItemStack> list = playerDataInstance.getInventory(player.getUniqueId());
+        if (list == null || list.isEmpty()) return false;
+        for (ItemStack item : list) {
+            if (item == null || !item.hasItemMeta()) continue;
+            String accessoryId = item.getItemMeta().getPersistentDataContainer().get(accessoryKey, PersistentDataType.STRING);
+            if (id.equals(accessoryId)) return true;
         }
         return false;
     }
