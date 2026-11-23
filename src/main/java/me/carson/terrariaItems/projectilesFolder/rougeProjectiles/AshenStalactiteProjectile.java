@@ -103,7 +103,9 @@ public class AshenStalactiteProjectile extends RougeProjectiles {
                 if(result.getHitEntity()!=null){
                     if(result.getHitEntity() instanceof LivingEntity target){
                         int temp= target.getMaximumNoDamageTicks();
-                        target.setMaximumNoDamageTicks(0);
+                        if(target.getType()!=EntityType.PLAYER){
+                            target.setMaximumNoDamageTicks(0);
+                        }
                         DamageSource source = DamageSource.builder(damageType).withCausingEntity(player).withDirectEntity(player).build();
                         target.damage((damage+weaponDamage+getStealthDamage(weaponDamage+damage,currentStealth)),source);
                         hitEntityEffect(target,player);

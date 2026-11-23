@@ -1,5 +1,6 @@
 package me.carson.terrariaItems.enemyProjectilesFolder;
 
+import me.carson.terrariaItems.debuffsFolder.DebuffManager;
 import org.bukkit.*;
 import org.bukkit.block.Block;
 import org.bukkit.block.BlockFace;
@@ -25,6 +26,7 @@ public abstract class EnemyProjectile implements Listener {
     protected final int bounces;
     protected final DamageType damageType;
     protected final Particle.DustOptions particle;
+    public final DebuffManager debuffManager=DebuffManager.getInstance();
 
     public EnemyProjectile(Plugin plugin, int damage, float projSpeed, String texture, String id, int peirce, int bounces, DamageType damageType, Particle.DustOptions particle) {
         this.plugin = plugin;

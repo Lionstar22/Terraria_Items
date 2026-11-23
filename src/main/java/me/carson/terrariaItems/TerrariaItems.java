@@ -6,6 +6,7 @@ import io.github.retrooper.packetevents.factory.spigot.SpigotPacketEventsBuilder
 import me.carson.terrariaItems.accesoryFolder.AccessoryListeners;
 import me.carson.terrariaItems.blocksFolder.CustomBlockListeners;
 import me.carson.terrariaItems.blocksFolder.CustomBlockManager;
+import me.carson.terrariaItems.debuffsFolder.DebuffManager;
 import me.carson.terrariaItems.handlers.BloodMoonManager;
 import me.carson.terrariaItems.enemiesFolder.EnemyManager;
 import me.carson.terrariaItems.handlers.*;
@@ -62,6 +63,7 @@ public final class TerrariaItems extends JavaPlugin{
         ToolManager.initialize(this);
         StealthManager.initialize(this);
         VanityManager.initialize(this);
+        DebuffManager.initialize(this);
 
 
         CustomRecipeDiscoverManager.initialize(this);

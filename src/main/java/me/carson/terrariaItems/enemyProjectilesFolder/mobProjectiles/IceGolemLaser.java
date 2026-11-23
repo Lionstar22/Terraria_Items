@@ -1,5 +1,6 @@
 package me.carson.terrariaItems.enemyProjectilesFolder.mobProjectiles;
 
+import me.carson.terrariaItems.debuffsFolder.Debuffs.Freezing;
 import me.carson.terrariaItems.enemyProjectilesFolder.EnemyProjectile;
 import org.bukkit.block.Block;
 import org.bukkit.damage.DamageType;
@@ -17,6 +18,9 @@ public class IceGolemLaser extends EnemyProjectile {
     @Override
     public void hitEntityEffect(LivingEntity entity) {
         entity.setFreezeTicks(200);
+        if(Math.random()<0.2){
+            debuffManager.getDebuff("Freezing").applyDebuff(entity,20);
+        }
     }
 
     @Override
