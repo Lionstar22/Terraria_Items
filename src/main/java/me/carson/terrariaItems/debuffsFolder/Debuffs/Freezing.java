@@ -14,7 +14,7 @@ public class Freezing extends Debuff{
 
 
     public Freezing(Plugin plugin) {
-        super(plugin,new Particle.DustOptions(Color.fromRGB(81, 236, 244), 1f));
+        super(plugin,"Freezing",new Particle.DustOptions(Color.fromRGB(81, 236, 244), 1f));
     }
 
     @Override
@@ -22,14 +22,15 @@ public class Freezing extends Debuff{
         if(target instanceof Player player){
            if(accessoryManager.hasAccessory(player,"HandWarmer")){return;}
         }
-        spawnParticles(target);
-        double temp=target.getAttribute(Attribute.MOVEMENT_SPEED).getValue();
-        target.getAttribute(Attribute.MOVEMENT_SPEED).addModifier(new AttributeModifier(new NamespacedKey(plugin,"freezing_move_speed"),-temp, AttributeModifier.Operation.ADD_NUMBER, EquipmentSlotGroup.ANY));
-
+        if (getRecord(target, debuffID) == null) {
+            spawnParticles(target);
+            target.getAttribute(Attribute.MOVEMENT_SPEED).addModifier(new AttributeModifier(new NamespacedKey(plugin,"freezing_move_speed"),-99, AttributeModifier.Operation.ADD_NUMBER, EquipmentSlotGroup.ANY));
+        }
         BukkitTask[] task = new BukkitTask[1];
         task[0]= Bukkit.getScheduler().runTaskLater(plugin, () -> {
-            target.getAttribute(Attribute.MOVEMENT_SPEED).removeModifier(new AttributeModifier(new NamespacedKey(plugin,"freezing_move_speed"),-temp, AttributeModifier.Operation.ADD_NUMBER, EquipmentSlotGroup.ANY));
+            target.getAttribute(Attribute.MOVEMENT_SPEED).removeModifier(new AttributeModifier(new NamespacedKey(plugin,"freezing_move_speed"),-99, AttributeModifier.Operation.ADD_NUMBER, EquipmentSlotGroup.ANY));
+            removeDebuff(target,debuffID);
         }, duration);
+        addDebuffList(target,debuffID,task[0]);
     }
-
 }

@@ -19,13 +19,14 @@ public class AcidVenom extends Debuff{
 
 
     public AcidVenom(Plugin plugin) {
-        super(plugin,new Particle.DustOptions(Color.fromRGB(148, 77, 157), 1f));
+        super(plugin,"AcidVenom",new Particle.DustOptions(Color.fromRGB(148, 77, 157), 1f));
     }
 
     @Override
     public void applyDebuff(LivingEntity target, int duration) {
-
-        spawnParticles(target);
+        if (getRecord(target, debuffID) == null) {
+            spawnParticles(target);
+        }
         final int[] tick = {0};
         BukkitTask[] task = new BukkitTask[1];
         task[0]= Bukkit.getScheduler().runTaskTimer(plugin,() -> {
@@ -38,9 +39,11 @@ public class AcidVenom extends Debuff{
                 target.setMaximumNoDamageTicks(temp);
             }
             if (tick[0] >= duration) {
+                removeDebuff(target,debuffID);
                 task[0].cancel();
             }
         }, 0, 1);
+        addDebuffList(target,debuffID,task[0]);
     }
 
 }

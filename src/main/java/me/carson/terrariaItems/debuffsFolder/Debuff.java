@@ -13,13 +13,15 @@ import java.util.Objects;
 public abstract class Debuff {
 
     public final Plugin plugin;
+    protected final String debuffID;
     public final AccessoryManager accessoryManager=AccessoryManager.getInstance();
     protected final Particle.DustOptions particle;
     private record debuffRecord(String debuff,BukkitTask task) {}
     private final Multimap<LivingEntity, debuffRecord> debuffList= ArrayListMultimap.create();
 
-    public Debuff(Plugin plugin, Particle.DustOptions particle){
+    public Debuff(Plugin plugin,String debuffID, Particle.DustOptions particle){
         this.plugin=plugin;
+        this.debuffID=debuffID;
         this.particle = particle;
     }
 
@@ -29,7 +31,7 @@ public abstract class Debuff {
         entity.getWorld().spawnParticle(Particle.DUST, entity.getEyeLocation(), 30, 0.5, 0.5, 0.5, 0,particle);
     }
 
-    public debuffRecord getDebuff(LivingEntity entity,String debuff){
+    public debuffRecord getRecord(LivingEntity entity,String debuff){
         if(!debuffList.containsKey(entity)){
             return null;
         } else{
@@ -43,12 +45,20 @@ public abstract class Debuff {
     }
 
     public void addDebuffList(LivingEntity entity, String debuff, BukkitTask bukkitTask){
-        debuffRecord record= getDebuff(entity,debuff);
+        debuffRecord record= getRecord(entity,debuff);
         if(record!=null){
             record.task.cancel();
             debuffList.remove(entity,record);
         }
         debuffList.put(entity,new debuffRecord(debuff,bukkitTask));
+    }
+
+    public void removeDebuff(LivingEntity entity, String debuff){
+        debuffRecord record= getRecord(entity,debuff);
+        if(record!=null){
+            record.task.cancel();
+            debuffList.remove(entity,record);
+        }
     }
 
 }
