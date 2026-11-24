@@ -19,7 +19,7 @@ public class NeedlerProjectile extends Projectile {
 
     @Override
     public void hitEntityEffect(LivingEntity entity, Player player) {
-        entity.addPotionEffect(new PotionEffect(PotionEffectType.POISON,30,2,false,true,true));
+        debuffManager.getDebuff("AcidVenom").applyDebuff(entity,30);
     }
 
     @Override

@@ -11,6 +11,7 @@ import org.bukkit.entity.LivingEntity;
 import org.bukkit.entity.Player;
 import org.bukkit.inventory.EquipmentSlotGroup;
 import org.bukkit.plugin.Plugin;
+import org.bukkit.scheduler.BukkitTask;
 
 public class Ichor extends Debuff{
 
@@ -23,13 +24,10 @@ public class Ichor extends Debuff{
     public void applyDebuff(LivingEntity target, int duration) {
         spawnParticles(target);
         target.getAttribute(Attribute.ARMOR).addModifier(new AttributeModifier(new NamespacedKey(plugin,"ichor"),-6, AttributeModifier.Operation.ADD_NUMBER, EquipmentSlotGroup.ANY));
-        Bukkit.getScheduler().runTaskLater(plugin, () -> {
+        BukkitTask[] task = new BukkitTask[1];
+        task[0]= Bukkit.getScheduler().runTaskLater(plugin, () -> {
             target.getAttribute(Attribute.ARMOR).removeModifier(new AttributeModifier(new NamespacedKey(plugin,"ichor"),-6, AttributeModifier.Operation.ADD_NUMBER, EquipmentSlotGroup.ANY));
         }, duration);
     }
 
-    @Override
-    public void applyDamagingDebuff(LivingEntity target, int duration) {
-
-    }
 }

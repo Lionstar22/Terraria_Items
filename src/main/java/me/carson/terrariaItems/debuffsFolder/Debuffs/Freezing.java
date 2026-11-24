@@ -8,6 +8,7 @@ import org.bukkit.entity.LivingEntity;
 import org.bukkit.entity.Player;
 import org.bukkit.inventory.EquipmentSlotGroup;
 import org.bukkit.plugin.Plugin;
+import org.bukkit.scheduler.BukkitTask;
 
 public class Freezing extends Debuff{
 
@@ -24,13 +25,11 @@ public class Freezing extends Debuff{
         spawnParticles(target);
         double temp=target.getAttribute(Attribute.MOVEMENT_SPEED).getValue();
         target.getAttribute(Attribute.MOVEMENT_SPEED).addModifier(new AttributeModifier(new NamespacedKey(plugin,"freezing_move_speed"),-temp, AttributeModifier.Operation.ADD_NUMBER, EquipmentSlotGroup.ANY));
-        Bukkit.getScheduler().runTaskLater(plugin, () -> {
+
+        BukkitTask[] task = new BukkitTask[1];
+        task[0]= Bukkit.getScheduler().runTaskLater(plugin, () -> {
             target.getAttribute(Attribute.MOVEMENT_SPEED).removeModifier(new AttributeModifier(new NamespacedKey(plugin,"freezing_move_speed"),-temp, AttributeModifier.Operation.ADD_NUMBER, EquipmentSlotGroup.ANY));
         }, duration);
     }
 
-    @Override
-    public void applyDamagingDebuff(LivingEntity target, int duration) {
-
-    }
 }

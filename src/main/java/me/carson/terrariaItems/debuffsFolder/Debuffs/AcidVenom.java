@@ -10,30 +10,25 @@ import org.bukkit.entity.EntityType;
 import org.bukkit.entity.LivingEntity;
 import org.bukkit.inventory.EquipmentSlotGroup;
 import org.bukkit.plugin.Plugin;
+import org.bukkit.scheduler.BukkitTask;
 import org.bukkit.util.RayTraceResult;
 import org.bukkit.util.Vector;
+import org.jetbrains.annotations.NotNull;
 
 public class AcidVenom extends Debuff{
 
 
     public AcidVenom(Plugin plugin) {
-        super(plugin,new Particle.DustOptions(Color.fromRGB(254, 202, 80), 1f));
+        super(plugin,new Particle.DustOptions(Color.fromRGB(148, 77, 157), 1f));
     }
 
     @Override
     public void applyDebuff(LivingEntity target, int duration) {
-        spawnParticles(target);
-        target.getAttribute(Attribute.ARMOR).addModifier(new AttributeModifier(new NamespacedKey(plugin,"ichor"),-6, AttributeModifier.Operation.ADD_NUMBER, EquipmentSlotGroup.ANY));
-        Bukkit.getScheduler().runTaskLater(plugin, () -> {
-            target.getAttribute(Attribute.ARMOR).removeModifier(new AttributeModifier(new NamespacedKey(plugin,"ichor"),-6, AttributeModifier.Operation.ADD_NUMBER, EquipmentSlotGroup.ANY));
-        }, duration);
-    }
 
-    @Override
-    public void applyDamagingDebuff(LivingEntity target, int duration) {
         spawnParticles(target);
         final int[] tick = {0};
-        Bukkit.getScheduler().runTaskTimer(plugin, task -> {
+        BukkitTask[] task = new BukkitTask[1];
+        task[0]= Bukkit.getScheduler().runTaskTimer(plugin,() -> {
             tick[0]++;
             if(tick[0]%5==0){
                 int temp= target.getMaximumNoDamageTicks();
@@ -43,8 +38,9 @@ public class AcidVenom extends Debuff{
                 target.setMaximumNoDamageTicks(temp);
             }
             if (tick[0] >= duration) {
-                task.cancel();
+                task[0].cancel();
             }
         }, 0, 1);
     }
+
 }
