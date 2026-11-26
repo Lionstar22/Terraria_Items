@@ -1,7 +1,9 @@
 package me.carson.terrariaItems.handlers;
 
+import me.carson.terrariaItems.debuffsFolder.DebuffManager;
 import org.bukkit.Bukkit;
 import org.bukkit.Location;
+import org.bukkit.NamespacedKey;
 import org.bukkit.Particle;
 import org.bukkit.damage.DamageType;
 import org.bukkit.entity.LivingEntity;
@@ -11,6 +13,7 @@ import org.bukkit.event.EventHandler;
 import org.bukkit.event.Listener;
 import org.bukkit.event.entity.EntityDamageByEntityEvent;
 import org.bukkit.event.entity.EntityDamageEvent;
+import org.bukkit.persistence.PersistentDataType;
 import org.bukkit.plugin.Plugin;
 import org.bukkit.projectiles.ProjectileSource;
 
@@ -19,10 +22,13 @@ import java.util.UUID;
 public class PlayerDamageHandler implements Listener {
 
     private final Plugin plugin;
+    private final NamespacedKey key;
+    public final DebuffManager debuffManager=DebuffManager.getInstance();
     private final PlayerDataHandler playerInstance=PlayerDataHandler.getInstance();
 
     public PlayerDamageHandler(Plugin plugin) {
         this.plugin = plugin;
+        key = new NamespacedKey(plugin, "custom_enemy");
         Bukkit.getPluginManager().registerEvents(this, plugin);
     }
 
@@ -78,6 +84,23 @@ public class PlayerDamageHandler implements Listener {
     public void onPlayerDamage(EntityDamageEvent event) {
         if (!(event.getEntity() instanceof Player player)) return;
         event.setDamage(event.getDamage()-(event.getDamage()*playerInstance.getDamageReduction(player.getUniqueId())));
+    }
+
+    @EventHandler
+    public void onPlayerDamaged(EntityDamageByEntityEvent event) {
+        if(!(event.getDamager() instanceof LivingEntity damagingEntity)){return;}
+        if(!(event.getEntity() instanceof LivingEntity hurtEntity)){return;}
+        String entityID=damagingEntity.getPersistentDataContainer().get(key, PersistentDataType.STRING);
+        if(entityID==null){return;}
+
+        switch (entityID){
+            case "Werewolf" -> {
+                if(Math.random()<1.2){
+                    debuffManager.getDebuff("Bleed").applyDebuff(hurtEntity,400);
+                }
+            }
+        }
+
     }
 
 }

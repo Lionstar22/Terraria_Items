@@ -110,6 +110,8 @@ public class AccessoryManager implements Listener {
         accessoryList.put("ObsidianSkullRose",new ObsidianSkullRose(plugin));
         accessoryList.put("MagmaSkull",new MagmaSkull(plugin));
         accessoryList.put("MoltenSkullRose",new MoltenSkullRose(plugin));
+        accessoryList.put("MedicatedBandage",new MedicatedBandage(plugin));
+        accessoryList.put("AdhesiveBandage",new AdhesiveBandage(plugin));
 
         itemRegistry.addFromAccessory(accessoryList);
         Bukkit.getPluginManager().registerEvents(this, plugin);

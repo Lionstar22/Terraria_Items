@@ -50,6 +50,7 @@ public final class TerrariaItems extends JavaPlugin{
 
         PacketEvents.getAPI().init();
 
+        DebuffManager.initialize(this);
         ItemRegistry.initialize(this);
         WorldDataHandler.initialize(this);
         PlayerDataHandler.initialize(this);
@@ -64,7 +65,6 @@ public final class TerrariaItems extends JavaPlugin{
         ToolManager.initialize(this);
         StealthManager.initialize(this);
         VanityManager.initialize(this);
-        DebuffManager.initialize(this);
 
 
         CustomRecipeDiscoverManager.initialize(this);

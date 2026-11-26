@@ -94,4 +94,5 @@ public abstract class Accessory {
     public abstract void onPlayerHit(Player player, EntityDamageEvent event);
 
     public abstract void onPlayerEffect(Player player, EntityPotionEffectEvent event);
+
 }

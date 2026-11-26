@@ -20,10 +20,13 @@ public abstract class Debuff implements Listener {
 
     public final Plugin plugin;
     protected final String debuffID;
-    public final AccessoryManager accessoryManager=AccessoryManager.getInstance();
     protected final Particle.DustOptions particle;
     private record debuffRecord(Debuff debuff,BukkitTask task) {}
     private final Multimap<LivingEntity, debuffRecord> debuffList= ArrayListMultimap.create();
+
+    protected AccessoryManager accessoryManager() {
+        return AccessoryManager.getInstance();
+    }
 
     public Debuff(Plugin plugin,String debuffID, Particle.DustOptions particle){
         this.plugin=plugin;

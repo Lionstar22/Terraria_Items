@@ -22,6 +22,12 @@ public class Bleed extends Debuff{
 
     @Override
     public void applyDebuff(LivingEntity target, int duration) {
+        if(target instanceof Player player){
+            if(accessoryManager().hasAccessory(player,"AdhesiveBandage")){return;}
+            if(accessoryManager().hasAccessory(player,"MedicatedBandage")){return;}
+            if(accessoryManager().hasAccessory(player,"AnkhCharm")){return;}
+            if(accessoryManager().hasAccessory(player,"AnkhShield")){return;}
+        }
         if (getRecord(target, this) == null) {
             spawnParticles(target);
         }
@@ -32,7 +38,7 @@ public class Bleed extends Debuff{
                 task[0].cancel();
             }
             tick[0]++;
-            if(tick[0]%10==0){
+            if(tick[0]%30==0){
                 int temp= target.getMaximumNoDamageTicks();
                 target.setMaximumNoDamageTicks(0);
                 DamageSource source = DamageSource.builder(DamageType.MAGIC).build();

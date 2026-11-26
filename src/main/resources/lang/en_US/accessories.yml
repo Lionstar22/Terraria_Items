@@ -361,3 +361,11 @@ toolbelt:
   name: "Toolbelt"
   lore:
     - "&7Increases block placement range by 1"
+adhesive_bandage:
+  name: "Adhesive Bandage"
+  lore:
+    - "&7Grants immunity to Bleeding"
+medicated_bandage:
+  name: "Medicated Bandage"
+  lore:
+    - "Grants immunity to Poisoned and Bleeding"

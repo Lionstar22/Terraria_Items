@@ -244,6 +244,11 @@ public class MobDeathListeners implements Listener {
                             event.getDrops().add(MagicQuiver.getItem(plugin));
                         }
                     }
+                    case "Werewolf" -> {
+                        if (Math.random() < 0.02) {
+                            event.getDrops().add(AdhesiveBandage.getItem(plugin));
+                        }
+                    }
                     case "SandElemental" -> {
                         event.getDrops().clear();
                         event.getDrops().add(ForbiddenFragment.getItem(plugin));

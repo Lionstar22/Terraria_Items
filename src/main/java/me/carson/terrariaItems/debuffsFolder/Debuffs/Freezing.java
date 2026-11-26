@@ -20,7 +20,7 @@ public class Freezing extends Debuff{
     @Override
     public void applyDebuff(LivingEntity target, int duration) {
         if(target instanceof Player player){
-           if(accessoryManager.hasAccessory(player,"HandWarmer")){return;}
+           if(accessoryManager().hasAccessory(player,"HandWarmer")){return;}
         }
         if (getRecord(target, this) == null) {
             spawnParticles(target);
