@@ -4,6 +4,7 @@ import me.carson.terrariaItems.accesoryFolder.accessories.*;
 import me.carson.terrariaItems.handlers.WorldDataHandler;
 import me.carson.terrariaItems.materialsFolder.materials.ForbiddenFragment;
 import me.carson.terrariaItems.materialsFolder.materials.FrostCore;
+import me.carson.terrariaItems.materialsFolder.materials.MolluskHusk;
 import me.carson.terrariaItems.materialsFolder.materials.souls.*;
 import me.carson.terrariaItems.miscFolder.fishingRods.ChumCaster;
 import me.carson.terrariaItems.toolFolder.tools.summons.BloodyTear;
@@ -135,6 +136,17 @@ public class MobDeathListeners implements Listener {
                         ItemStack custom = RougeEmblem.getItem(plugin);
                         e.getDrops().add(custom);
                     }
+                }
+                case GUARDIAN -> {
+                    if(rand<0.1){
+                        e.getDrops().add(MolluskHusk.getItem(plugin));
+                    }
+                }
+                case ELDER_GUARDIAN -> {
+                    int ammount = ThreadLocalRandom.current().nextInt(1, 4);
+                    ItemStack item = new ItemStack(MolluskHusk.getItem(plugin));
+                    item.setAmount(ammount);
+                    e.getDrops().add(item);
                 }
                 case ENDER_DRAGON -> {
                     if(rand<0.33){

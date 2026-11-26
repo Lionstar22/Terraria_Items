@@ -253,3 +253,30 @@ desert_prowler_pants:
     - "&7+10 Stealth"
     - "&7+4% Critical Strike chance"
     - "&7+3 Armor"
+umbraphile_boots:
+  name: "Umbraphile Boots"
+  lore:
+    - "&7+25 Stealth"
+    - "&7+9% Rogue Damage"
+    - "&7+6% Critical Strike chance"
+    - "&720% Movement Speed Increase"
+    - "&7+15 Armor"
+umbraphile_regalia:
+  name: "Umbraphile Regalia"
+  lore:
+    - "&7+30 Stealth"
+    - "&7+10% Rogue Damage"
+    - "&7+10% Critical Strike chance"
+    - "&7+25 Armor"
+umbraphile_hood:
+  name: "Umbraphile Hood"
+  lore:
+    - "&7+25 Stealth"
+    - "&7+8% Rogue Damage"
+    - "&7+20 Armor"
+umbraphile_leggings:
+  name: "Umbraphile Leggings"
+  lore:
+    - "&7+30 Stealth"
+    - "&7+5% Rogue Damage"
+    - "&7+20 Armor"

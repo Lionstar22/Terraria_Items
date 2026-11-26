@@ -25,6 +25,10 @@ import me.carson.terrariaItems.armorFolder.armors.necroArmor.NecroHelmet;
 import me.carson.terrariaItems.armorFolder.armors.necroArmor.NecroLeggings;
 import me.carson.terrariaItems.armorFolder.armors.shadowArmor.*;
 import me.carson.terrariaItems.armorFolder.armors.timArmor.WizardHat;
+import me.carson.terrariaItems.armorFolder.armors.umbraphileArmor.UmbraphileBoots;
+import me.carson.terrariaItems.armorFolder.armors.umbraphileArmor.UmbraphileHood;
+import me.carson.terrariaItems.armorFolder.armors.umbraphileArmor.UmbraphileLeggings;
+import me.carson.terrariaItems.armorFolder.armors.umbraphileArmor.UmbraphileRegalia;
 import me.carson.terrariaItems.handlers.ItemRegistry;
 import me.carson.terrariaItems.listeners.ArmorChangeEvent;
 import org.bukkit.Bukkit;
@@ -96,6 +100,10 @@ public class ArmorManager implements Listener {
         armorList.put("DesertProwlerLeggings",new DesertProwlerLeggings(plugin));
         armorList.put("DesertProwlerPants",new DesertProwlerPants(plugin));
         armorList.put("ForbiddenCirclet",new ForbiddenCirclet(plugin));
+        armorList.put("UmbraphileBoots",new UmbraphileBoots(plugin));
+        armorList.put("UmbraphileHood",new UmbraphileHood(plugin));
+        armorList.put("UmbraphileLeggings",new UmbraphileLeggings(plugin));
+        armorList.put("UmbraphileRegalia",new UmbraphileRegalia(plugin));
 
         itemRegistry.addFromArmor(armorList);
         Bukkit.getPluginManager().registerEvents(this, plugin);

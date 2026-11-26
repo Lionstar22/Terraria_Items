@@ -57,6 +57,7 @@ public class MaterialManager implements Listener {
         materialList.add(new IllegalGunParts(plugin));
         materialList.add(new Ruby(plugin));
         materialList.add(new UnholyCore(plugin));
+        materialList.add(new MolluskHusk(plugin));
 
         itemRegistry.addFromMaterials(materialList);
     }

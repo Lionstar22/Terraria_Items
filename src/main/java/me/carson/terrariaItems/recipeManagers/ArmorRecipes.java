@@ -14,6 +14,10 @@ import me.carson.terrariaItems.armorFolder.armors.necroArmor.NecroBreastplate;
 import me.carson.terrariaItems.armorFolder.armors.necroArmor.NecroGreaves;
 import me.carson.terrariaItems.armorFolder.armors.necroArmor.NecroHelmet;
 import me.carson.terrariaItems.armorFolder.armors.necroArmor.NecroLeggings;
+import me.carson.terrariaItems.armorFolder.armors.umbraphileArmor.UmbraphileBoots;
+import me.carson.terrariaItems.armorFolder.armors.umbraphileArmor.UmbraphileHood;
+import me.carson.terrariaItems.armorFolder.armors.umbraphileArmor.UmbraphileLeggings;
+import me.carson.terrariaItems.armorFolder.armors.umbraphileArmor.UmbraphileRegalia;
 import me.carson.terrariaItems.handlers.CustomRecipeDiscoverManager;
 import me.carson.terrariaItems.handlers.CustomRecipeManager;
 import me.carson.terrariaItems.materialsFolder.materials.*;
@@ -91,6 +95,58 @@ public class ArmorRecipes{
         registerDesertProwlerShirtRecipe();
         registerDesertProwlerLeggingsRecipe();
         registerDesertProwlerPantsRecipe();
+        registerUmbraphileHoodRecipe();
+        registerUmbraphileRegaliaRecipe();
+        registerUmbraphileLeggingsRecipe();
+        registerUmbraphileBootsRecipe();
+    }
+
+    private void registerUmbraphileHoodRecipe(){
+        ItemStack item= UmbraphileHood.getItem(plugin);
+        NamespacedKey key = new NamespacedKey(plugin, "hm_UmbraphileHood");
+        ShapedRecipe recipe = new ShapedRecipe(key, item);
+        recipe.shape("HHH","B B","   ");
+        recipe.setIngredient('H', new RecipeChoice.ExactChoice( HallowedBar.getItem(plugin)));
+        recipe.setIngredient('B', new RecipeChoice.ExactChoice(new ItemStack(Material.BLACK_DYE)));
+        recipe.setCategory(CraftingBookCategory.EQUIPMENT);
+        recipeManager.register(recipe);
+
+    }
+
+    private void registerUmbraphileRegaliaRecipe(){
+        ItemStack item= UmbraphileRegalia.getItem(plugin);
+        NamespacedKey key = new NamespacedKey(plugin, "hm_UmbraphileRegalia");
+        ShapedRecipe recipe = new ShapedRecipe(key, item);
+        recipe.shape("H H","HBH","HBH");
+        recipe.setIngredient('H', new RecipeChoice.ExactChoice( HallowedBar.getItem(plugin)));
+        recipe.setIngredient('B', new RecipeChoice.ExactChoice(new ItemStack(Material.BLACK_DYE)));
+        recipe.setCategory(CraftingBookCategory.EQUIPMENT);
+        recipeManager.register(recipe);
+
+    }
+
+    private void registerUmbraphileLeggingsRecipe(){
+        ItemStack item= UmbraphileLeggings.getItem(plugin);
+        NamespacedKey key = new NamespacedKey(plugin, "hm_UmbraphileLeggings");
+        ShapedRecipe recipe = new ShapedRecipe(key, item);
+        recipe.shape("HHH","B B","B B");
+        recipe.setIngredient('H', new RecipeChoice.ExactChoice( HallowedBar.getItem(plugin)));
+        recipe.setIngredient('B', new RecipeChoice.ExactChoice(new ItemStack(Material.BLACK_DYE)));
+        recipe.setCategory(CraftingBookCategory.EQUIPMENT);
+        recipeManager.register(recipe);
+
+    }
+
+    private void registerUmbraphileBootsRecipe(){
+        ItemStack item= UmbraphileBoots.getItem(plugin);
+        NamespacedKey key = new NamespacedKey(plugin, "hm_UmbraphileBoots");
+        ShapedRecipe recipe = new ShapedRecipe(key, item);
+        recipe.shape("   ","H H","B B");
+        recipe.setIngredient('H', new RecipeChoice.ExactChoice( HallowedBar.getItem(plugin)));
+        recipe.setIngredient('B', new RecipeChoice.ExactChoice(new ItemStack(Material.BLACK_DYE)));
+        recipe.setCategory(CraftingBookCategory.EQUIPMENT);
+        recipeManager.register(recipe);
+
     }
 
     private void registerDesertProwlerHatRecipe(){

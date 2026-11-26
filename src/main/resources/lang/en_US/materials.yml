@@ -90,3 +90,7 @@ hemopiranha:
   name: "Hemopiranha"
   lore:
     - ""
+mollusk_husk:
+  name: "Mollusk Husk"
+  lore:
+    - "The remains of a mollusk"
