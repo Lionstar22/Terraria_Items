@@ -10,7 +10,7 @@ import org.bukkit.plugin.Plugin;
 public class Crystalline extends Rogue {
 
     public Crystalline(Plugin plugin) {
-        super(plugin,"crystalline.name","#96FF96", Material.PRISMARINE,"crystalline","Crystalline",5,0.75f,4,0,40,"crystalline.lore");
+        super(plugin,"crystalline.name","#96FF96", Material.PRISMARINE,"crystalline","Crystalline",5,0.75f,3,0,40,"crystalline.lore");
     }
 
     public static ItemStack getItem(Plugin plugin) {

@@ -24,12 +24,15 @@ public class AcidVenom extends Debuff{
 
     @Override
     public void applyDebuff(LivingEntity target, int duration) {
-        if (getRecord(target, debuffID) == null) {
+        if (getRecord(target, this) == null) {
             spawnParticles(target);
         }
         final int[] tick = {0};
         BukkitTask[] task = new BukkitTask[1];
         task[0]= Bukkit.getScheduler().runTaskTimer(plugin,() -> {
+            if(target.isDead()){
+                task[0].cancel();
+            }
             tick[0]++;
             if(tick[0]%5==0){
                 int temp= target.getMaximumNoDamageTicks();
@@ -39,11 +42,16 @@ public class AcidVenom extends Debuff{
                 target.setMaximumNoDamageTicks(temp);
             }
             if (tick[0] >= duration) {
-                removeDebuff(target,debuffID);
+                removeDebuff(target,this);
                 task[0].cancel();
             }
         }, 0, 1);
-        addDebuffList(target,debuffID,task[0]);
+        addDebuffList(target,this,task[0]);
+    }
+
+    @Override
+    public void cancelDebuff(LivingEntity target) {
+
     }
 
 }

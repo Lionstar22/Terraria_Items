@@ -97,6 +97,19 @@ public class WeaponRecipes {
         registerInfernalKrisRecipe();
         registerBrimbladeRecipe();
         registerCrystallineRecipe();
+        registerPrismallineRecipe();
+    }
+
+    private void registerPrismallineRecipe(){
+        ItemStack item= Prismalline.getItem(plugin);
+        NamespacedKey key = new NamespacedKey(plugin, "hm_Prismalline");
+        ShapedRecipe recipe = new ShapedRecipe(key, item);
+        recipe.shape("PMP","MCM","PMP");
+        recipe.setIngredient('P',new RecipeChoice.ExactChoice(new ItemStack(Material.PRISMARINE_SHARD)));
+        recipe.setIngredient('M',new RecipeChoice.ExactChoice(MolluskHusk.getItem(plugin)));
+        recipe.setIngredient('C',new RecipeChoice.ExactChoice(Crystalline.getItem(plugin)));
+        recipe.setCategory(CraftingBookCategory.EQUIPMENT);
+        recipeManager.register(recipe);
     }
 
     private void registerCrystallineRecipe(){

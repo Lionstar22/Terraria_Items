@@ -25,7 +25,7 @@ public class CrystallineProjectile extends RougeProjectiles {
     private final double spread=0.25;
 
     public CrystallineProjectile(Plugin plugin) {
-        super(plugin, 4,  "crystalline", "CrystallineProjectile",0,0, DamageType.TRIDENT,null);
+        super(plugin, 3,  "crystalline", "CrystallineProjectile",0,0, DamageType.TRIDENT,null);
     }
 
     @Override

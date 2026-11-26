@@ -19,7 +19,7 @@ public class IceGolemLaser extends EnemyProjectile {
     public void hitEntityEffect(LivingEntity entity) {
         entity.setFreezeTicks(200);
         if(Math.random()<0.2){
-            debuffManager.getDebuff("Freezing").applyDebuff(entity,20);
+            debuffManager.getDebuff("Freezing").applyDebuff(entity,200);
         }
     }
 

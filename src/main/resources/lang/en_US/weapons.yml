@@ -463,6 +463,13 @@ crystalline:
   lore:
     - "&7Splits into several projectiles"
     - "&7as it travels"
-    - "&74 Rogue Damage"
+    - "&73 Rogue Damage"
     - "&5Stealth strikes make the"
     - "&5blade split more"
+prismalline:
+  name: "Prismalline"
+  lore:
+    - "&7Throws daggers that split"
+    - "&78 Rogue Damage"
+    - "&5Stealth strikes additionally explode into"
+    - "&5prism shards and briefly stun enemies"

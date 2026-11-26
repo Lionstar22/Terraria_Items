@@ -1,8 +1,6 @@
 package me.carson.terrariaItems.debuffsFolder;
 
-import me.carson.terrariaItems.debuffsFolder.Debuffs.AcidVenom;
-import me.carson.terrariaItems.debuffsFolder.Debuffs.Freezing;
-import me.carson.terrariaItems.debuffsFolder.Debuffs.Ichor;
+import me.carson.terrariaItems.debuffsFolder.Debuffs.*;
 import org.bukkit.plugin.Plugin;
 import org.bukkit.plugin.java.JavaPlugin;
 
@@ -21,6 +19,9 @@ public class DebuffManager {
         debuffMap.put("Freezing",new Freezing(plugin));
         debuffMap.put("Ichor",new Ichor(plugin));
         debuffMap.put("AcidVenom",new AcidVenom(plugin));
+        debuffMap.put("Eutrophication",new Eutrophication(plugin));
+        debuffMap.put("BrokenArmor",new BrokenArmor(plugin));
+        debuffMap.put("Bleed",new Bleed(plugin));
     }
 
     public Debuff getDebuff(String debuffID){

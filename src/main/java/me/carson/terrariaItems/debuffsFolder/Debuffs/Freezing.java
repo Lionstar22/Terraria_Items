@@ -22,15 +22,20 @@ public class Freezing extends Debuff{
         if(target instanceof Player player){
            if(accessoryManager.hasAccessory(player,"HandWarmer")){return;}
         }
-        if (getRecord(target, debuffID) == null) {
+        if (getRecord(target, this) == null) {
             spawnParticles(target);
             target.getAttribute(Attribute.MOVEMENT_SPEED).addModifier(new AttributeModifier(new NamespacedKey(plugin,"freezing_move_speed"),-99, AttributeModifier.Operation.ADD_NUMBER, EquipmentSlotGroup.ANY));
         }
         BukkitTask[] task = new BukkitTask[1];
         task[0]= Bukkit.getScheduler().runTaskLater(plugin, () -> {
-            target.getAttribute(Attribute.MOVEMENT_SPEED).removeModifier(new AttributeModifier(new NamespacedKey(plugin,"freezing_move_speed"),-99, AttributeModifier.Operation.ADD_NUMBER, EquipmentSlotGroup.ANY));
-            removeDebuff(target,debuffID);
+            cancelDebuff(target);
         }, duration);
-        addDebuffList(target,debuffID,task[0]);
+        addDebuffList(target,this,task[0]);
+    }
+
+    @Override
+    public void cancelDebuff(LivingEntity target) {
+        target.getAttribute(Attribute.MOVEMENT_SPEED).removeModifier(new AttributeModifier(new NamespacedKey(plugin,"freezing_move_speed"),0, AttributeModifier.Operation.ADD_NUMBER, EquipmentSlotGroup.ANY));
+        removeDebuff(target,this);
     }
 }
