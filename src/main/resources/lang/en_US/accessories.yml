@@ -369,3 +369,11 @@ medicated_bandage:
   name: "Medicated Bandage"
   lore:
     - "Grants immunity to Poisoned and Bleeding"
+armor_polish:
+  name: "Armor Polish"
+  lore:
+    - "&7Grants immunity to Broken Armor"
+armor_bracing:
+  name: "Armor Bracing"
+  lore:
+    - "Grants immunity to Weakness and Broken Armor"

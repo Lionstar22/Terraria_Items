@@ -1,5 +1,6 @@
 package me.carson.terrariaItems.enemiesFolder.enemies;
 
+import me.carson.terrariaItems.armorFolder.armors.ArmoredSkeletonArmor.ArmoredSkeletonChestplate;
 import me.carson.terrariaItems.armorFolder.armors.iceGolemArmor.IceGolemBoots;
 import me.carson.terrariaItems.armorFolder.armors.iceGolemArmor.IceGolemChestplate;
 import me.carson.terrariaItems.armorFolder.armors.iceGolemArmor.IceGolemLeggings;
@@ -156,7 +157,7 @@ public class CustomSkeletons extends CustomEnemy implements Listener {
         skeleton.setCanPickupItems(false);
         EntityEquipment equipment=skeleton.getEquipment();
         equipment.setHelmet(ArmoredSkeletonHat.getItem(plugin));
-        equipment.setChestplate(null);
+        equipment.setChestplate(ArmoredSkeletonChestplate.getItem(plugin));
         equipment.setLeggings(null);
         equipment.setBoots(null);
         equipment.setItemInMainHand(null);

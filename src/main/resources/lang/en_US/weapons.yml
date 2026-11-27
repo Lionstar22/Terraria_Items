@@ -473,3 +473,8 @@ prismalline:
     - "&78 Rogue Damage"
     - "&5Stealth strikes additionally explode into"
     - "&5prism shards and briefly stun enemies"
+beam_sword:
+  name: "Beam Sword"
+  lore:
+    - "&7Shoots a beam of light"
+    - "&78 Meele Damage"

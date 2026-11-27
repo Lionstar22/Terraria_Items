@@ -8,6 +8,7 @@ import org.bukkit.Particle;
 import org.bukkit.attribute.Attribute;
 import org.bukkit.attribute.AttributeModifier;
 import org.bukkit.entity.LivingEntity;
+import org.bukkit.entity.Player;
 import org.bukkit.inventory.EquipmentSlotGroup;
 import org.bukkit.plugin.Plugin;
 import org.bukkit.scheduler.BukkitTask;
@@ -21,6 +22,12 @@ public class BrokenArmor extends Debuff{
 
     @Override
     public void applyDebuff(LivingEntity target, int duration) {
+        if(target instanceof Player player){
+            if(accessoryManager().hasAccessory(player,"ArmorPolish")){return;}
+            if(accessoryManager().hasAccessory(player,"ArmorBracing")){return;}
+            if(accessoryManager().hasAccessory(player,"AnkhCharm")){return;}
+            if(accessoryManager().hasAccessory(player,"AnkhShield")){return;}
+        }
         double halfArmor=target.getAttribute(Attribute.ARMOR).getValue()/2;
         if (getRecord(target, this) == null) {
             spawnParticles(target);

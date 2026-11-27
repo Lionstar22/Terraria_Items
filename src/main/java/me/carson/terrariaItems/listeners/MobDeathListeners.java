@@ -12,6 +12,7 @@ import me.carson.terrariaItems.weaponsFolder.weapons.bowFolder.bows.BloodRainBow
 import me.carson.terrariaItems.weaponsFolder.weapons.gunFolder.guns.ClockworkAssaultRifle;
 import me.carson.terrariaItems.weaponsFolder.weapons.magicFolder.magicWeapons.LaserRifle;
 import me.carson.terrariaItems.weaponsFolder.weapons.magicFolder.magicWeapons.MagicDagger;
+import me.carson.terrariaItems.weaponsFolder.weapons.meleeFolder.melee.BeamSword;
 import me.carson.terrariaItems.weaponsFolder.weapons.meleeFolder.melee.BreakerBlade;
 import me.carson.terrariaItems.weaponsFolder.weapons.rougeFolder.rogue.AshenStalactite;
 import me.carson.terrariaItems.weaponsFolder.weapons.throwableFolder.throwablesFolder.Bomb;
@@ -245,8 +246,16 @@ public class MobDeathListeners implements Listener {
                         }
                     }
                     case "Werewolf" -> {
-                        if (Math.random() < 0.02) {
+                        if (Math.random() < 0.03) {
                             event.getDrops().add(AdhesiveBandage.getItem(plugin));
+                        }
+                    }
+                    case "ArmoredSkeleton" -> {
+                        if (Math.random() < 0.03) {
+                            event.getDrops().add(ArmorPolish.getItem(plugin));
+                        }
+                        if (Math.random() < 0.01) {
+                            event.getDrops().add(BeamSword.getItem(plugin));
                         }
                     }
                     case "SandElemental" -> {

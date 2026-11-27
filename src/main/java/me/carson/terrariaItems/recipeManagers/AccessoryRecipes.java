@@ -82,6 +82,17 @@ public class AccessoryRecipes {
         registerMagmaSkullRecipe();
         registerMoltenSkullRoseRecipe();
         registerMedicatedBandageRecipe();
+        registerArmorBracingRecipe();
+    }
+
+    private void registerArmorBracingRecipe(){
+        ItemStack item= ArmorBracing.getItem(plugin);
+        NamespacedKey key = new NamespacedKey(plugin, "hm_ArmorBracing");
+        ShapelessRecipe recipe = new ShapelessRecipe(key, item);
+        recipe.addIngredient(new RecipeChoice.ExactChoice(ArmorPolish.getItem(plugin)));
+        recipe.addIngredient(new RecipeChoice.ExactChoice(Vitamins.getItem(plugin)));
+        recipe.setCategory(CraftingBookCategory.EQUIPMENT);
+        recipeManager.register(recipe);
     }
 
     private void registerMedicatedBandageRecipe(){
@@ -458,7 +469,7 @@ public class AccessoryRecipes {
         NamespacedKey key = new NamespacedKey(plugin, "hm_AnkhCharm");
         ShapelessRecipe recipe = new ShapelessRecipe(key, item);
         recipe.addIngredient(new RecipeChoice.ExactChoice(MedicatedBandage.getItem(plugin)));
-        recipe.addIngredient(new RecipeChoice.ExactChoice(Vitamins.getItem(plugin)));
+        recipe.addIngredient(new RecipeChoice.ExactChoice(ArmorBracing.getItem(plugin)));
         recipe.addIngredient(new RecipeChoice.ExactChoice(Blindfold.getItem(plugin)));
         recipe.addIngredient(new RecipeChoice.ExactChoice(FastClock.getItem(plugin)));
         recipe.setCategory(CraftingBookCategory.EQUIPMENT);

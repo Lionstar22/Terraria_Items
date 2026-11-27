@@ -111,6 +111,7 @@ public class WeaponManager implements Listener {
         weaponList.put("AshenStalactite",new AshenStalactite(plugin));
         weaponList.put("Crystalline",new Crystalline(plugin));
         weaponList.put("Prismalline",new Prismalline(plugin));
+        weaponList.put("BeamSword",new BeamSword(plugin));
 
         itemRegistry.addFromWeapon(weaponList);
         Bukkit.getPluginManager().registerEvents(this, plugin);
