@@ -95,8 +95,13 @@ public class PlayerDamageHandler implements Listener {
 
         switch (entityID){
             case "Werewolf" -> {
-                if(Math.random()<1.2){
+                if(Math.random()<0.2){
                     debuffManager.getDebuff("Bleed").applyDebuff(hurtEntity,400);
+                }
+            }
+            case "ArmoredSkeleton" -> {
+                if(Math.random()<0.16){
+                    debuffManager.getDebuff("BrokenArmor").applyDebuff(hurtEntity,1200);
                 }
             }
         }

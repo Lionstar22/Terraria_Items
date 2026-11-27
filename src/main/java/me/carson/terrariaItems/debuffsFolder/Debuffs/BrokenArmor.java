@@ -21,7 +21,7 @@ public class BrokenArmor extends Debuff{
 
     @Override
     public void applyDebuff(LivingEntity target, int duration) {
-        double halfArmor=target.getAttribute(Attribute.ARMOR).getValue();
+        double halfArmor=target.getAttribute(Attribute.ARMOR).getValue()/2;
         if (getRecord(target, this) == null) {
             spawnParticles(target);
             target.getAttribute(Attribute.ARMOR).addModifier(new AttributeModifier(new NamespacedKey(plugin,"BrokenArmor"),-halfArmor, AttributeModifier.Operation.ADD_NUMBER, EquipmentSlotGroup.ANY));

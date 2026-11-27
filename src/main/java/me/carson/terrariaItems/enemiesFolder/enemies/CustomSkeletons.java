@@ -84,6 +84,8 @@ public class CustomSkeletons extends CustomEnemy implements Listener {
                         spawnUndeadMiner(skeleton);
                     } else if (rand<0.6) {  //50%
                         spawnSkeletonArcher(skeleton);
+                    } else if (rand<0.85) {    //25%
+                        spawnArmoredSkeleton(skeleton);
                     }
                 }
                 case 3->{
@@ -95,6 +97,8 @@ public class CustomSkeletons extends CustomEnemy implements Listener {
                         spawnUndeadMiner(skeleton);
                     } else if (rand<0.66) {    //50%
                         spawnSkeletonArcher(skeleton);
+                    } else if (rand<0.91) {    //25%
+                        spawnArmoredSkeleton(skeleton);
                     }
                 }
             }
@@ -139,6 +143,25 @@ public class CustomSkeletons extends CustomEnemy implements Listener {
         equipment.setItemInMainHand(bow);
         equipment.setHelmetDropChance(0f);
         equipment.setItemInMainHandDropChance(0f);
+    }
+
+    public void spawnArmoredSkeleton(Skeleton skeleton){
+        skeleton.setCustomName(lang.get("enemies","armored_skeleton.name"));
+        skeleton.setCustomNameVisible(false);
+        skeleton.getAttribute(Attribute.MAX_HEALTH).setBaseValue(40);
+        skeleton.setHealth(40);
+        skeleton.getAttribute(Attribute.MOVEMENT_SPEED).setBaseValue(0.2);
+        skeleton.getAttribute(Attribute.ATTACK_DAMAGE).setBaseValue(15);
+        skeleton.getPersistentDataContainer().set(key, PersistentDataType.STRING,"ArmoredSkeleton");
+        skeleton.setCanPickupItems(false);
+        EntityEquipment equipment=skeleton.getEquipment();
+        equipment.setHelmet(ArmoredSkeletonHat.getItem(plugin));
+        equipment.setChestplate(null);
+        equipment.setLeggings(null);
+        equipment.setBoots(null);
+        equipment.setItemInMainHand(null);
+        equipment.setHelmetDropChance(0f);
+        equipment.setChestplateDropChance(0f);
     }
 
     public void spawnUndeadMiner(Skeleton skeleton){
