@@ -280,3 +280,39 @@ umbraphile_leggings:
     - "&7+30 Stealth"
     - "&7+5% Rogue Damage"
     - "&7+20 Armor"
+mollusk_shellmet:
+  name: "Mollusk Shellmet"
+  lore:
+    - "&7+5% Damage"
+    - "&7+4% Crit Chance"
+    - "&7+3% Damage Reductions"
+    - "&7Increased speed in water"
+    - "&7Decreased speed on land"
+    - "&7+4 Armor"
+mollusk_shellplate:
+  name: "Mollusk Shellplate"
+  lore:
+    - "&7+6% Damage"
+    - "&7+5% Crit Chance"
+    - "&7+3% Damage Reductions"
+    - "&7Increased speed in water"
+    - "&7Decreased speed on land"
+    - "&7+9 Armor"
+mollusk_shelleggings:
+  name: "Mollusk Shelleggings"
+  lore:
+    - "&7+6% Damage"
+    - "&7+5% Crit Chance"
+    - "&7+3% Damage Reductions"
+    - "&7Increased speed in water"
+    - "&7Decreased speed on land"
+    - "&7+7 Armor"
+mollusk_boots:
+  name: "Mollusk Boots"
+  lore:
+    - "&7+5% Damage"
+    - "&7+4% Crit Chance"
+    - "&7+3% Damage Reductions"
+    - "&7Increased speed in water"
+    - "&7Decreased speed on land"
+    - "&7+5 Armor"

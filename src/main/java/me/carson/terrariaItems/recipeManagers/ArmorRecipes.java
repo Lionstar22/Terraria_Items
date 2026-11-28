@@ -10,6 +10,10 @@ import me.carson.terrariaItems.armorFolder.armors.jungleArmor.JungleHat;
 import me.carson.terrariaItems.armorFolder.armors.jungleArmor.JungleLeggings;
 import me.carson.terrariaItems.armorFolder.armors.jungleArmor.JunglePants;
 import me.carson.terrariaItems.armorFolder.armors.jungleArmor.JungleShirt;
+import me.carson.terrariaItems.armorFolder.armors.molluskArmor.MolluskBoots;
+import me.carson.terrariaItems.armorFolder.armors.molluskArmor.MolluskShelleggings;
+import me.carson.terrariaItems.armorFolder.armors.molluskArmor.MolluskShellmet;
+import me.carson.terrariaItems.armorFolder.armors.molluskArmor.MolluskShellplate;
 import me.carson.terrariaItems.armorFolder.armors.necroArmor.NecroBreastplate;
 import me.carson.terrariaItems.armorFolder.armors.necroArmor.NecroGreaves;
 import me.carson.terrariaItems.armorFolder.armors.necroArmor.NecroHelmet;
@@ -99,7 +103,56 @@ public class ArmorRecipes{
         registerUmbraphileRegaliaRecipe();
         registerUmbraphileLeggingsRecipe();
         registerUmbraphileBootsRecipe();
+        registerMolluskShellmetRecipe();
+        registerMolluskShellplateRecipe();
+        registerMolluskShelleggingsRecipe();
+        registerMolluskBootsRecipe();
     }
+
+    private void registerMolluskShellmetRecipe(){
+        ItemStack item= MolluskShellmet.getItem(plugin);
+        NamespacedKey key = new NamespacedKey(plugin, "hm_MolluskShellmet");
+        ShapedRecipe recipe = new ShapedRecipe(key, item);
+        recipe.shape("MMM","S S","   ");
+        recipe.setIngredient('M', new RecipeChoice.ExactChoice(MolluskHusk.getItem(plugin)));
+        recipe.setIngredient('S', new RecipeChoice.ExactChoice(new ItemStack(Material.PRISMARINE_SHARD)));
+
+        recipe.setCategory(CraftingBookCategory.EQUIPMENT);
+        recipeManager.register(recipe);
+    }
+
+    private void registerMolluskShellplateRecipe(){
+        ItemStack item= MolluskShellplate.getItem(plugin);
+        NamespacedKey key = new NamespacedKey(plugin, "hm_MolluskShellplate");
+        ShapedRecipe recipe = new ShapedRecipe(key, item);
+        recipe.shape("M M","MSM","MCM");
+        recipe.setIngredient('M', new RecipeChoice.ExactChoice(MolluskHusk.getItem(plugin)));
+        recipe.setIngredient('S', new RecipeChoice.ExactChoice(new ItemStack(Material.PRISMARINE_SHARD)));
+        recipe.setIngredient('C', new RecipeChoice.ExactChoice(new ItemStack(Material.PRISMARINE_CRYSTALS)));
+        recipe.setCategory(CraftingBookCategory.EQUIPMENT);
+        recipeManager.register(recipe);
+    }
+
+    private void registerMolluskShelleggingsRecipe(){
+        ItemStack item= MolluskShelleggings.getItem(plugin);
+        NamespacedKey key = new NamespacedKey(plugin, "hm_MolluskShelleggings");
+        ShapedRecipe recipe = new ShapedRecipe(key, item);
+        recipe.shape("MMM","C C","M M");
+        recipe.setIngredient('M', new RecipeChoice.ExactChoice(MolluskHusk.getItem(plugin)));
+        recipe.setIngredient('C', new RecipeChoice.ExactChoice(new ItemStack(Material.PRISMARINE_CRYSTALS)));
+        recipe.setCategory(CraftingBookCategory.EQUIPMENT);
+        recipeManager.register(recipe);
+    }
+    private void registerMolluskBootsRecipe(){
+        ItemStack item= MolluskBoots.getItem(plugin);
+        NamespacedKey key = new NamespacedKey(plugin, "hm_MolluskBoots");
+        ShapedRecipe recipe = new ShapedRecipe(key, item);
+        recipe.shape("M M","M M","   ");
+        recipe.setIngredient('M', new RecipeChoice.ExactChoice(MolluskHusk.getItem(plugin)));
+        recipe.setCategory(CraftingBookCategory.EQUIPMENT);
+        recipeManager.register(recipe);
+    }
+
 
     private void registerUmbraphileHoodRecipe(){
         ItemStack item= UmbraphileHood.getItem(plugin);
@@ -110,7 +163,6 @@ public class ArmorRecipes{
         recipe.setIngredient('B', new RecipeChoice.ExactChoice(new ItemStack(Material.BLACK_DYE)));
         recipe.setCategory(CraftingBookCategory.EQUIPMENT);
         recipeManager.register(recipe);
-
     }
 
     private void registerUmbraphileRegaliaRecipe(){
@@ -122,7 +174,6 @@ public class ArmorRecipes{
         recipe.setIngredient('B', new RecipeChoice.ExactChoice(new ItemStack(Material.BLACK_DYE)));
         recipe.setCategory(CraftingBookCategory.EQUIPMENT);
         recipeManager.register(recipe);
-
     }
 
     private void registerUmbraphileLeggingsRecipe(){
@@ -134,7 +185,6 @@ public class ArmorRecipes{
         recipe.setIngredient('B', new RecipeChoice.ExactChoice(new ItemStack(Material.BLACK_DYE)));
         recipe.setCategory(CraftingBookCategory.EQUIPMENT);
         recipeManager.register(recipe);
-
     }
 
     private void registerUmbraphileBootsRecipe(){
@@ -146,7 +196,6 @@ public class ArmorRecipes{
         recipe.setIngredient('B', new RecipeChoice.ExactChoice(new ItemStack(Material.BLACK_DYE)));
         recipe.setCategory(CraftingBookCategory.EQUIPMENT);
         recipeManager.register(recipe);
-
     }
 
     private void registerDesertProwlerHatRecipe(){

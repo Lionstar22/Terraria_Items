@@ -18,6 +18,10 @@ import me.carson.terrariaItems.armorFolder.armors.jungleArmor.JungleHat;
 import me.carson.terrariaItems.armorFolder.armors.jungleArmor.JungleLeggings;
 import me.carson.terrariaItems.armorFolder.armors.jungleArmor.JunglePants;
 import me.carson.terrariaItems.armorFolder.armors.jungleArmor.JungleShirt;
+import me.carson.terrariaItems.armorFolder.armors.molluskArmor.MolluskBoots;
+import me.carson.terrariaItems.armorFolder.armors.molluskArmor.MolluskShelleggings;
+import me.carson.terrariaItems.armorFolder.armors.molluskArmor.MolluskShellmet;
+import me.carson.terrariaItems.armorFolder.armors.molluskArmor.MolluskShellplate;
 import me.carson.terrariaItems.armorFolder.armors.moltenArmor.*;
 import me.carson.terrariaItems.armorFolder.armors.necroArmor.NecroBreastplate;
 import me.carson.terrariaItems.armorFolder.armors.necroArmor.NecroGreaves;
@@ -104,6 +108,11 @@ public class ArmorManager implements Listener {
         armorList.put("UmbraphileHood",new UmbraphileHood(plugin));
         armorList.put("UmbraphileLeggings",new UmbraphileLeggings(plugin));
         armorList.put("UmbraphileRegalia",new UmbraphileRegalia(plugin));
+        armorList.put("MolluskShellmet",new MolluskShellmet(plugin));
+        armorList.put("MolluskShellplate",new MolluskShellplate(plugin));
+        armorList.put("MolluskShelleggings",new MolluskShelleggings(plugin));
+        armorList.put("MolluskBoots",new MolluskBoots(plugin));
+
 
         itemRegistry.addFromArmor(armorList);
         Bukkit.getPluginManager().registerEvents(this, plugin);

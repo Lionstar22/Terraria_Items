@@ -24,7 +24,7 @@ public class Ichor extends Debuff{
     public void applyDebuff(LivingEntity target, int duration) {
         if (getRecord(target, this) == null) {
             spawnParticles(target);
-            target.getAttribute(Attribute.ARMOR).addModifier(new AttributeModifier(new NamespacedKey(plugin,"ichor"),-6, AttributeModifier.Operation.ADD_NUMBER, EquipmentSlotGroup.ANY));
+            target.getAttribute(Attribute.ARMOR).addModifier(new AttributeModifier(new NamespacedKey(plugin,"ichor"),-10, AttributeModifier.Operation.ADD_NUMBER, EquipmentSlotGroup.ANY));
         }
         BukkitTask[] task = new BukkitTask[1];
         task[0]= Bukkit.getScheduler().runTaskLater(plugin, () -> {
@@ -35,7 +35,7 @@ public class Ichor extends Debuff{
 
     @Override
     public void cancelDebuff(LivingEntity target) {
-        target.getAttribute(Attribute.ARMOR).removeModifier(new AttributeModifier(new NamespacedKey(plugin,"ichor"),-6, AttributeModifier.Operation.ADD_NUMBER, EquipmentSlotGroup.ANY));
+        target.getAttribute(Attribute.ARMOR).removeModifier(new AttributeModifier(new NamespacedKey(plugin,"ichor"),-10, AttributeModifier.Operation.ADD_NUMBER, EquipmentSlotGroup.ANY));
         removeDebuff(target,this);
     }
 
