@@ -285,7 +285,7 @@ mollusk_shellmet:
   lore:
     - "&7+5% Damage"
     - "&7+4% Crit Chance"
-    - "&7+3% Damage Reductions"
+    - "&7+3% Damage Reduction"
     - "&7Increased speed in water"
     - "&7Decreased speed on land"
     - "&7+4 Armor"
@@ -294,7 +294,7 @@ mollusk_shellplate:
   lore:
     - "&7+6% Damage"
     - "&7+5% Crit Chance"
-    - "&7+3% Damage Reductions"
+    - "&7+3% Damage Reduction"
     - "&7Increased speed in water"
     - "&7Decreased speed on land"
     - "&7+9 Armor"
@@ -303,7 +303,7 @@ mollusk_shelleggings:
   lore:
     - "&7+6% Damage"
     - "&7+5% Crit Chance"
-    - "&7+3% Damage Reductions"
+    - "&7+3% Damage Reduction"
     - "&7Increased speed in water"
     - "&7Decreased speed on land"
     - "&7+7 Armor"
@@ -312,7 +312,16 @@ mollusk_boots:
   lore:
     - "&7+5% Damage"
     - "&7+4% Crit Chance"
-    - "&7+3% Damage Reductions"
+    - "&7+3% Damage Reduction"
     - "&7Increased speed in water"
     - "&7Decreased speed on land"
     - "&7+5 Armor"
+mollusk_elytra:
+  name: "Mollusk Elytra"
+  lore:
+    - "&7+6% Damage"
+    - "&7+5% Crit Chance"
+    - "&7+3% Damage Reduction"
+    - "&7Increased speed in water"
+    - "&7Decreased speed on land"
+    - "&7+4 Armor"

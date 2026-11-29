@@ -10,10 +10,7 @@ import me.carson.terrariaItems.armorFolder.armors.jungleArmor.JungleHat;
 import me.carson.terrariaItems.armorFolder.armors.jungleArmor.JungleLeggings;
 import me.carson.terrariaItems.armorFolder.armors.jungleArmor.JunglePants;
 import me.carson.terrariaItems.armorFolder.armors.jungleArmor.JungleShirt;
-import me.carson.terrariaItems.armorFolder.armors.molluskArmor.MolluskBoots;
-import me.carson.terrariaItems.armorFolder.armors.molluskArmor.MolluskShelleggings;
-import me.carson.terrariaItems.armorFolder.armors.molluskArmor.MolluskShellmet;
-import me.carson.terrariaItems.armorFolder.armors.molluskArmor.MolluskShellplate;
+import me.carson.terrariaItems.armorFolder.armors.molluskArmor.*;
 import me.carson.terrariaItems.armorFolder.armors.necroArmor.NecroBreastplate;
 import me.carson.terrariaItems.armorFolder.armors.necroArmor.NecroGreaves;
 import me.carson.terrariaItems.armorFolder.armors.necroArmor.NecroHelmet;
@@ -107,6 +104,18 @@ public class ArmorRecipes{
         registerMolluskShellplateRecipe();
         registerMolluskShelleggingsRecipe();
         registerMolluskBootsRecipe();
+        registerMolluskElytraRecipe();
+    }
+
+    private void registerMolluskElytraRecipe(){
+        ItemStack item= MolluskElytra.getItem(plugin);
+        NamespacedKey key = new NamespacedKey(plugin, "hm_MolluskElytra");
+        ShapedRecipe recipe = new ShapedRecipe(key, item);
+        recipe.shape(" M ","MEM"," M ");
+        recipe.setIngredient('M', new RecipeChoice.ExactChoice(MolluskHusk.getItem(plugin)));
+        recipe.setIngredient('E', new RecipeChoice.ExactChoice(new ItemStack(Material.ELYTRA)));
+        recipe.setCategory(CraftingBookCategory.EQUIPMENT);
+        recipeManager.register(recipe);
     }
 
     private void registerMolluskShellmetRecipe(){
@@ -116,7 +125,6 @@ public class ArmorRecipes{
         recipe.shape("MMM","S S","   ");
         recipe.setIngredient('M', new RecipeChoice.ExactChoice(MolluskHusk.getItem(plugin)));
         recipe.setIngredient('S', new RecipeChoice.ExactChoice(new ItemStack(Material.PRISMARINE_SHARD)));
-
         recipe.setCategory(CraftingBookCategory.EQUIPMENT);
         recipeManager.register(recipe);
     }

@@ -18,10 +18,7 @@ import me.carson.terrariaItems.armorFolder.armors.jungleArmor.JungleHat;
 import me.carson.terrariaItems.armorFolder.armors.jungleArmor.JungleLeggings;
 import me.carson.terrariaItems.armorFolder.armors.jungleArmor.JunglePants;
 import me.carson.terrariaItems.armorFolder.armors.jungleArmor.JungleShirt;
-import me.carson.terrariaItems.armorFolder.armors.molluskArmor.MolluskBoots;
-import me.carson.terrariaItems.armorFolder.armors.molluskArmor.MolluskShelleggings;
-import me.carson.terrariaItems.armorFolder.armors.molluskArmor.MolluskShellmet;
-import me.carson.terrariaItems.armorFolder.armors.molluskArmor.MolluskShellplate;
+import me.carson.terrariaItems.armorFolder.armors.molluskArmor.*;
 import me.carson.terrariaItems.armorFolder.armors.moltenArmor.*;
 import me.carson.terrariaItems.armorFolder.armors.necroArmor.NecroBreastplate;
 import me.carson.terrariaItems.armorFolder.armors.necroArmor.NecroGreaves;
@@ -112,6 +109,7 @@ public class ArmorManager implements Listener {
         armorList.put("MolluskShellplate",new MolluskShellplate(plugin));
         armorList.put("MolluskShelleggings",new MolluskShelleggings(plugin));
         armorList.put("MolluskBoots",new MolluskBoots(plugin));
+        armorList.put("MolluskElytra",new MolluskElytra(plugin));
 
 
         itemRegistry.addFromArmor(armorList);
