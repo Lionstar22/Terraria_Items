@@ -249,3 +249,82 @@ desert_prowler_pants:
     - "&7+10 de Sigilo"
     - "&7+4% de probabilidad de golpe crítico"
     - "&7+3 de Armadura"
+umbraphile_boots:
+  name: "Botas Umbrófilas"
+  lore:
+    - "&7+25 de Sigilo"
+    - "&7+9% de Daño Pícaro"
+    - "&7+6% de probabilidad de golpe crítico"
+    - "&7Aumento del 20% de velocidad de movimiento"
+    - "&7+15 de Armadura"
+umbraphile_regalia:
+  name: "Atuendo Umbrófilo"
+  lore:
+    - "&7+30 de Sigilo"
+    - "&7+10% de Daño Pícaro"
+    - "&7+10% de probabilidad de golpe crítico"
+    - "&7+25 de Armadura"
+umbraphile_hood:
+  name: "Capucha Umbrófila"
+  lore:
+    - "&7+25 de Sigilo"
+    - "&7+8% de Daño Pícaro"
+    - "&7+20 de Armadura"
+umbraphile_leggings:
+  name: "Mallas Umbrófilas"
+  lore:
+    - "&7+30 de Sigilo"
+    - "&7+5% de Daño Pícaro"
+    - "&7+20 de Armadura"
+umbraphile_elytra:
+  name: "Élitros Umbrófilos"
+  lore:
+    - "&7+30 de Sigilo"
+    - "&7+10% de Daño Pícaro"
+    - "&7+10% de probabilidad de golpe crítico"
+    - "&7+10 de Armadura"
+mollusk_shellmet:
+  name: "Casco de Concha de Molusco"
+  lore:
+    - "&7+5% de Daño"
+    - "&7+4% de probabilidad de crítico"
+    - "&7+3% de reducción de daño"
+    - "&7Mayor velocidad en el agua"
+    - "&7Menor velocidad en tierra"
+    - "&7+4 de Armadura"
+mollusk_shellplate:
+  name: "Peto de Concha de Molusco"
+  lore:
+    - "&7+6% de Daño"
+    - "&7+5% de probabilidad de crítico"
+    - "&7+3% de reducción de daño"
+    - "&7Mayor velocidad en el agua"
+    - "&7Menor velocidad en tierra"
+    - "&7+9 de Armadura"
+mollusk_shelleggings:
+  name: "Grebas de Concha de Molusco"
+  lore:
+    - "&7+6% de Daño"
+    - "&7+5% de probabilidad de crítico"
+    - "&7+3% de reducción de daño"
+    - "&7Mayor velocidad en el agua"
+    - "&7Menor velocidad en tierra"
+    - "&7+7 de Armadura"
+mollusk_boots:
+  name: "Botas de Molusco"
+  lore:
+    - "&7+5% de Daño"
+    - "&7+4% de probabilidad de crítico"
+    - "&7+3% de reducción de daño"
+    - "&7Mayor velocidad en el agua"
+    - "&7Menor velocidad en tierra"
+    - "&7+5 de Armadura"
+mollusk_elytra:
+  name: "Élitros de Molusco"
+  lore:
+    - "&7+6% de Daño"
+    - "&7+5% de probabilidad de crítico"
+    - "&7+3% de reducción de daño"
+    - "&7Mayor velocidad en el agua"
+    - "&7Menor velocidad en tierra"
+    - "&7+4 de Armadura"

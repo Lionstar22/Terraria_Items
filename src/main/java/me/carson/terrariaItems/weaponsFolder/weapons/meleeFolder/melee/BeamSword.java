@@ -21,7 +21,7 @@ public class BeamSword extends Sword {
     private final HashMap<UUID, Long> lastClickTime = new HashMap<>();
 
     public BeamSword(Plugin plugin) {
-        super(plugin,"beam_sword.name","#FF9696",Material.DIAMOND_SWORD,"beam_sword","BeamSword",0,0.5f,8,0,50,"beam_sword.lore");
+        super(plugin,"beam_sword.name","#FF9696",Material.DIAMOND_SWORD,"beam_sword","BeamSword",0,0.5f,10,0,50,"beam_sword.lore");
     }
 
     public static ItemStack getItem(Plugin plugin) {

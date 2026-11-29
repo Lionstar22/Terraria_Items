@@ -360,3 +360,19 @@ toolbelt:
   name: "Cinturón de Herramientas"
   lore:
     - "&7Aumenta el alcance de colocación de bloques en 1"
+adhesive_bandage:
+  name: "Vendaje Adhesivo"
+  lore:
+    - "&7Otorga inmunidad al Sangrado"
+medicated_bandage:
+  name: "Vendaje Medicado"
+  lore:
+    - "&7Otorga inmunidad al Envenenamiento y al Sangrado"
+armor_polish:
+  name: "Pulimento de Armadura"
+  lore:
+    - "&7Otorga inmunidad a la Armadura Rota"
+armor_bracing:
+  name: "Refuerzo de Armadura"
+  lore:
+    - "&7Otorga inmunidad a la Debilidad y a la Armadura Rota"

@@ -149,8 +149,8 @@ public class CustomSkeletons extends CustomEnemy implements Listener {
     public void spawnArmoredSkeleton(Skeleton skeleton){
         skeleton.setCustomName(lang.get("enemies","armored_skeleton.name"));
         skeleton.setCustomNameVisible(false);
-        skeleton.getAttribute(Attribute.MAX_HEALTH).setBaseValue(40);
-        skeleton.setHealth(40);
+        skeleton.getAttribute(Attribute.MAX_HEALTH).setBaseValue(45);
+        skeleton.setHealth(45);
         skeleton.getAttribute(Attribute.MOVEMENT_SPEED).setBaseValue(0.2);
         skeleton.getAttribute(Attribute.ATTACK_DAMAGE).setBaseValue(15);
         skeleton.getPersistentDataContainer().set(key, PersistentDataType.STRING,"ArmoredSkeleton");

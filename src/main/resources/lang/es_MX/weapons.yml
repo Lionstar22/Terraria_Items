@@ -458,3 +458,23 @@ ashen_stalactite:
     - "&5Los golpes sigilosos lanzan una estalactita"
     - "&5más dañina que se desmorona"
     - "&5en polvo dañino"
+crystalline:
+  name: "Cristalino"
+  lore:
+    - "&7Se divide en varios proyectiles"
+    - "&7mientras viaja"
+    - "&73 de Daño Pícaro"
+    - "&5Los golpes sigilosos hacen que la"
+    - "&5hoja se divida más"
+prismalline:
+  name: "Prismalino"
+  lore:
+    - "&7Lanza dagas que se dividen"
+    - "&78 de Daño Pícaro"
+    - "&5Los golpes sigilosos además explotan en"
+    - "&5fragmentos de prisma y aturden brevemente a los enemigos"
+beam_sword:
+  name: "Espada de Rayo"
+  lore:
+    - "&7Dispara un rayo de luz"
+    - "&710 de Daño Cuerpo a Cuerpo"

@@ -358,3 +358,19 @@ toolbelt:
   name: "工具腰带"
   lore:
     - "&7方块放置范围增加1"
+adhesive_bandage:
+  name: "粘性绷带"
+  lore:
+    - "&7免疫流血"
+medicated_bandage:
+  name: "药用绷带"
+  lore:
+    - "&7免疫中毒和流血"
+armor_polish:
+  name: "盔甲抛光剂"
+  lore:
+    - "&7免疫护甲破损"
+armor_bracing:
+  name: "盔甲加固"
+  lore:
+    - "&7免疫虚弱和护甲破损"

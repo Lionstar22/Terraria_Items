@@ -249,6 +249,7 @@ public class PrismallineProjectile extends RougeProjectiles {
     }
 
     private void createShards(int amount,Player player,ItemDisplay proj, Vector direction,double currentStealth){
+        player.getWorld().playSound(proj.getLocation(), "terraria:frost_bolt_impact", 0.5F, 1.0F);
         for(int i=0;i<amount;i++){
             new PrismShard(plugin).makeShard(player,proj.getLocation(),direction,currentStealth);
         }

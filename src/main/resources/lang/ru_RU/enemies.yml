@@ -34,3 +34,5 @@ the_groom:
   name: "Жених"
 the_bride:
   name: "Невеста"
+armored_skeleton:
+  name: "Бронированный Скелет"

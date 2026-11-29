@@ -7,6 +7,7 @@ import org.bukkit.event.entity.EntityDamageEvent;
 import org.bukkit.event.entity.EntityPotionEffectEvent;
 import org.bukkit.inventory.ItemStack;
 import org.bukkit.plugin.Plugin;
+import org.bukkit.potion.PotionEffectType;
 
 
 public class ArmorBracing extends Accessory  {
@@ -30,7 +31,10 @@ public class ArmorBracing extends Accessory  {
 
     @Override
     public void onPlayerEffect(Player player, EntityPotionEffectEvent event) {
-
+        if(event.getNewEffect() == null){return;}
+        if(event.getNewEffect().getType()== PotionEffectType.WEAKNESS){
+            event.setCancelled(true);
+        }
     }
 
 

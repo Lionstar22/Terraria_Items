@@ -213,7 +213,7 @@ public class CrystallineProjectile extends RougeProjectiles {
                             target.setMaximumNoDamageTicks(0);
                         }
                         DamageSource source = DamageSource.builder(damageType).withCausingEntity(player).withDirectEntity(player).build();
-                        target.damage((damage+getStealthDamage(damage,currentStealth)),source);
+                        target.damage((damage+getStealthDamage(damage,currentStealth)/2),source);
                         hitEntityEffect(target,player);
                         target.setMaximumNoDamageTicks(temp);
                     }
@@ -305,7 +305,7 @@ public class CrystallineProjectile extends RougeProjectiles {
                             target.setMaximumNoDamageTicks(0);
                         }
                         DamageSource source = DamageSource.builder(damageType).withCausingEntity(player).withDirectEntity(player).build();
-                        target.damage((damage+getStealthDamage(damage,currentStealth)),source);
+                        target.damage((damage+getStealthDamage(damage,currentStealth)/2),source);
                         hitEntityEffect(target,player);
                         target.setMaximumNoDamageTicks(temp);
                     }

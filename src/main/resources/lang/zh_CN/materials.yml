@@ -89,3 +89,7 @@ hemopiranha:
   name: "血食食人鱼"
   lore:
     - ""
+mollusk_husk:
+  name: "软体壳体"
+  lore:
+    - "&7软体动物的遗骸"

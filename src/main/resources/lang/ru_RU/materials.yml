@@ -89,3 +89,7 @@ hemopiranha:
   name: "Гемопиранья"
   lore:
     - ""
+mollusk_husk:
+  name: "Оболочка Моллюска"
+  lore:
+    - "&7Останки моллюска"
