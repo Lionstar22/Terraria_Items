@@ -15,10 +15,7 @@ import me.carson.terrariaItems.armorFolder.armors.necroArmor.NecroBreastplate;
 import me.carson.terrariaItems.armorFolder.armors.necroArmor.NecroGreaves;
 import me.carson.terrariaItems.armorFolder.armors.necroArmor.NecroHelmet;
 import me.carson.terrariaItems.armorFolder.armors.necroArmor.NecroLeggings;
-import me.carson.terrariaItems.armorFolder.armors.umbraphileArmor.UmbraphileBoots;
-import me.carson.terrariaItems.armorFolder.armors.umbraphileArmor.UmbraphileHood;
-import me.carson.terrariaItems.armorFolder.armors.umbraphileArmor.UmbraphileLeggings;
-import me.carson.terrariaItems.armorFolder.armors.umbraphileArmor.UmbraphileRegalia;
+import me.carson.terrariaItems.armorFolder.armors.umbraphileArmor.*;
 import me.carson.terrariaItems.handlers.CustomRecipeDiscoverManager;
 import me.carson.terrariaItems.handlers.CustomRecipeManager;
 import me.carson.terrariaItems.materialsFolder.materials.*;
@@ -105,6 +102,7 @@ public class ArmorRecipes{
         registerMolluskShelleggingsRecipe();
         registerMolluskBootsRecipe();
         registerMolluskElytraRecipe();
+        registerUmbraphileElytraRecipe();
     }
 
     private void registerMolluskElytraRecipe(){
@@ -161,6 +159,17 @@ public class ArmorRecipes{
         recipeManager.register(recipe);
     }
 
+    private void registerUmbraphileElytraRecipe(){
+        ItemStack item= UmbraphileElytra.getItem(plugin);
+        NamespacedKey key = new NamespacedKey(plugin, "hm_UmbraphileElytra");
+        ShapedRecipe recipe = new ShapedRecipe(key, item);
+        recipe.shape("BHB","HEH","BHB");
+        recipe.setIngredient('H', new RecipeChoice.ExactChoice(HallowedBar.getItem(plugin)));
+        recipe.setIngredient('E', new RecipeChoice.ExactChoice(new ItemStack(Material.ELYTRA)));
+        recipe.setIngredient('B', new RecipeChoice.ExactChoice(new ItemStack(Material.BLACK_DYE)));
+        recipe.setCategory(CraftingBookCategory.EQUIPMENT);
+        recipeManager.register(recipe);
+    }
 
     private void registerUmbraphileHoodRecipe(){
         ItemStack item= UmbraphileHood.getItem(plugin);

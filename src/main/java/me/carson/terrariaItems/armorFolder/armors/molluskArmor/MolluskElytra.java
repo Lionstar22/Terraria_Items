@@ -21,7 +21,7 @@ public class MolluskElytra extends Armor {
     public static ItemStack getItem(Plugin plugin) {
         ItemStack item=new MolluskElytra(plugin).createItem();
         ItemMeta meta=item.getItemMeta();
-        meta.addAttributeModifier(Attribute.ARMOR,new AttributeModifier(new NamespacedKey(plugin,"hallowed_leggings_armor"),4.0, AttributeModifier.Operation.ADD_NUMBER, EquipmentSlotGroup.CHEST));
+        meta.addAttributeModifier(Attribute.ARMOR,new AttributeModifier(new NamespacedKey(plugin,"mollusk_elytra_armor"),4.0, AttributeModifier.Operation.ADD_NUMBER, EquipmentSlotGroup.CHEST));
         item.setItemMeta(meta);
         return item;
     }

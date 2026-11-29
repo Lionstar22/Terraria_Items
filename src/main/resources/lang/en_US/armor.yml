@@ -280,6 +280,13 @@ umbraphile_leggings:
     - "&7+30 Stealth"
     - "&7+5% Rogue Damage"
     - "&7+20 Armor"
+umbraphile_elytra:
+  name: "Umbraphile Elytra"
+  lore:
+    - "&7+30 Stealth"
+    - "&7+10% Rogue Damage"
+    - "&7+10% Critical Strike chance"
+    - "&7+10 Armor"
 mollusk_shellmet:
   name: "Mollusk Shellmet"
   lore:
