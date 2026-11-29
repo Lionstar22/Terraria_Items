@@ -18,13 +18,13 @@ import java.util.ArrayList;
 
 public class PrismShard extends RougeProjectiles {
 
-    private final double speed=0.6f;
+    private final double speed=0.75f;
     private final double gravStrength=0.015;
-    private final int duration=50;
+    private final int duration=60;
     private final double spread=0.3;
 
     public PrismShard(Plugin plugin) {
-        super(plugin, 8,  "prism_shard", "PrismShard",0,0, DamageType.TRIDENT,null);
+        super(plugin, 4,  "prism_shard", "PrismShard",0,0, DamageType.TRIDENT,null);
     }
 
     @Override
@@ -42,7 +42,7 @@ public class PrismShard extends RougeProjectiles {
 
     }
 
-    public void makeDebris(Player player, Location loc,Vector direction, double currentStealth,ArrayList<Entity> hitEntities){
+    public void makeShard(Player player, Location loc,Vector direction, double currentStealth){
         Vector dir=direction.clone().add(new Vector(
                 (Math.random() - 0.5) * spread,
                 (Math.random() - 0.5) * spread,
@@ -68,10 +68,10 @@ public class PrismShard extends RougeProjectiles {
         proj.setTeleportDuration(2);
         proj.setInterpolationDelay(-1);
         faceDirection(proj, dir);
-        moveDebris(player,proj,dir,currentStealth,hitEntities);
+        moveShard(player,proj,dir,currentStealth);
     }
 
-    private void moveDebris(Player player,ItemDisplay proj, Vector dir,double currentStealth,ArrayList<Entity> hitEntities){
+    private void moveShard(Player player,ItemDisplay proj, Vector dir,double currentStealth){
         final int[] tick = {0};
         final Vector[] direction = {dir};
 
@@ -88,14 +88,19 @@ public class PrismShard extends RougeProjectiles {
                 return;
             }
 
-            direction[0] = new Vector(direction[0].getX(), direction[0].getY() - gravStrength, direction[0].getZ());
+            LivingEntity homing=getClosestEntity(proj,player,25);
+            if(homing!=null){
+                direction[0]=vectorBetween(proj,homing).normalize().multiply(1);
+            }else{
+                direction[0] = new Vector(direction[0].getX(), direction[0].getY() - gravStrength, direction[0].getZ());
+            }
 
             //block handling
             Location now = proj.getLocation();
             Location next = now.clone().add(direction[0]);
             float dist= (float) now.distance(next);
 
-            RayTraceResult result= player.getWorld().rayTrace(now,direction[0],dist,FluidCollisionMode.NEVER,true,0.1, e -> (e.getType() != proj.getType())&&(e!=player)&&(!hitEntities.contains(e)));
+            RayTraceResult result= player.getWorld().rayTrace(now,direction[0],dist,FluidCollisionMode.NEVER,true,0.1, e -> (e.getType() != proj.getType())&&(e!=player));
             if(result!=null){
                 if(result.getHitBlock()!=null){
                     if(!result.getHitBlock().isPassable() && result.getHitBlockFace()!=null){
@@ -107,6 +112,7 @@ public class PrismShard extends RougeProjectiles {
                 if(result.getHitEntity()!=null){
                     if(result.getHitEntity() instanceof LivingEntity target){
                         int temp= target.getMaximumNoDamageTicks();
+                        debuffManager.getDebuff("Eutrophication").applyDebuff(target,20);
                         if(target.getType()!=EntityType.PLAYER){
                             target.setMaximumNoDamageTicks(0);
                         }
