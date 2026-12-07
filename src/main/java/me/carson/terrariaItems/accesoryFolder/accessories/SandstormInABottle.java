@@ -19,7 +19,7 @@ import java.util.List;
 public class SandstormInABottle extends Accessory{
 
     public SandstormInABottle(Plugin plugin){
-        super(plugin,"sandstorm_in_a_bottle.name","#96FF96", Material.FIREWORK_STAR,"sandstorm_in_a_bottle","SandstormInABottle","sandstorm_in_a_bottle.lore");
+        super(plugin,"sandstorm_in_a_bottle.name","#96FF96", Material.NETHER_BRICK,"sandstorm_in_a_bottle","SandstormInABottle","sandstorm_in_a_bottle.lore");
     }
 
     @Override

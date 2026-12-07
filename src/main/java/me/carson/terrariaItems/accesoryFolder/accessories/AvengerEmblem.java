@@ -18,7 +18,7 @@ import java.util.List;
 public class AvengerEmblem extends Accessory{
 
     public AvengerEmblem(Plugin plugin){
-        super(plugin,"avenger_emblem.name","#FF96FF", Material.GOLD_INGOT,"avenger_emblem","AvengerEmblem","avenger_emblem.lore");
+        super(plugin,"avenger_emblem.name","#FF96FF", Material.NETHER_BRICK,"avenger_emblem","AvengerEmblem","avenger_emblem.lore");
     }
 
     @Override

@@ -16,7 +16,7 @@ import org.bukkit.plugin.Plugin;
 public class Toolbelt extends Accessory  {
 
     public Toolbelt(Plugin plugin){
-        super(plugin,"toolbelt.name","#FFC896",Material.ARMS_UP_POTTERY_SHERD,"toolbelt","Toolbelt","toolbelt.lore");
+        super(plugin,"toolbelt.name","#FFC896",Material.NETHER_BRICK,"toolbelt","Toolbelt","toolbelt.lore");
     }
 
     @Override

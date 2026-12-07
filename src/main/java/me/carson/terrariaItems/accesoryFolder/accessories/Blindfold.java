@@ -19,7 +19,7 @@ import java.util.List;
 public class Blindfold extends Accessory{
 
     public Blindfold(Plugin plugin){
-        super(plugin,"blindfold.name","#FF9696", Material.ECHO_SHARD,"blindfold","Blindfold","blindfold.lore");
+        super(plugin,"blindfold.name","#FF9696", Material.NETHER_BRICK,"blindfold","Blindfold","blindfold.lore");
     }
 
     @Override

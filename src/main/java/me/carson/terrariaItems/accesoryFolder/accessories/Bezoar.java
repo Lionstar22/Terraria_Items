@@ -19,7 +19,7 @@ import java.util.List;
 public class Bezoar extends Accessory{
 
     public Bezoar(Plugin plugin){
-        super(plugin,"bezoar.name","#FF9696", Material.MOSS_BLOCK,"bezoar","Bezoar","bezoar.lore");
+        super(plugin,"bezoar.name","#FF9696", Material.NETHER_BRICK,"bezoar","Bezoar","bezoar.lore");
     }
 
     @Override

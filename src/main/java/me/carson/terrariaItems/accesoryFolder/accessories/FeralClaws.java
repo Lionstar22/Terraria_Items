@@ -28,7 +28,7 @@ import java.util.List;
 public class FeralClaws extends Accessory  {
 
     public FeralClaws(Plugin plugin){
-        super(plugin,"feral_claws.name","#FFC896",Material.LIME_DYE,"feral_claws","FeralClaws","feral_claws.lore");
+        super(plugin,"feral_claws.name","#FFC896",Material.NETHER_BRICK,"feral_claws","FeralClaws","feral_claws.lore");
     }
 
     @Override

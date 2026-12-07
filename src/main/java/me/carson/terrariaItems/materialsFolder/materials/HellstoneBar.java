@@ -8,7 +8,7 @@ import org.bukkit.plugin.Plugin;
 public class HellstoneBar extends Material {
 
     public HellstoneBar(Plugin plugin) {
-        super(plugin,"hellstone_bar.name","#96FF96", org.bukkit.Material.NETHER_BRICK,"hellstone_bar","HellstoneBar","hellstone_bar.lore");
+        super(plugin,"hellstone_bar.name","#96FF96", org.bukkit.Material.BRICK,"hellstone_bar","HellstoneBar","hellstone_bar.lore");
     }
 
     public static ItemStack getItem(Plugin plugin) {

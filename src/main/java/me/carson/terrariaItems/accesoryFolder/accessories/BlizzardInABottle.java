@@ -24,7 +24,7 @@ public class BlizzardInABottle extends Accessory{
 
 
     public BlizzardInABottle(Plugin plugin){
-        super(plugin,"blizzard_in_a_bottle.name","#9696FF", Material.FIREWORK_STAR,"blizzard_in_a_bottle","BlizzardInABottle","blizzard_in_a_bottle.lore");
+        super(plugin,"blizzard_in_a_bottle.name","#9696FF", Material.NETHER_BRICK,"blizzard_in_a_bottle","BlizzardInABottle","blizzard_in_a_bottle.lore");
     }
 
     @Override

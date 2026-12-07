@@ -12,7 +12,7 @@ import java.util.List;
 public class EmptyBullet extends Material {
 
     public EmptyBullet(Plugin plugin) {
-        super(plugin,"empty_bullet.name","#FFFFFF", org.bukkit.Material.GOLD_NUGGET,"empty_bullet","EmptyBullet", "empty_bullet.lore");
+        super(plugin,"empty_bullet.name","#FFFFFF", org.bukkit.Material.PAPER,"empty_bullet","EmptyBullet", "empty_bullet.lore");
     }
 
     public static ItemStack getItem(Plugin plugin) {

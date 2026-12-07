@@ -11,7 +11,7 @@ import java.util.List;
 public class FallenStar extends Material {
 
     public FallenStar(Plugin plugin) {
-        super(plugin,"fallen_star.name","#9696FF", org.bukkit.Material.GOLD_NUGGET,"fallen_star","FallenStar","fallen_star.lore");
+        super(plugin,"fallen_star.name","#9696FF", org.bukkit.Material.BRICK,"fallen_star","FallenStar","fallen_star.lore");
     }
 
     public static ItemStack getItem(Plugin plugin) {

@@ -24,7 +24,7 @@ import java.util.List;
 public class Shackle extends Accessory{
 
     public Shackle(Plugin plugin){
-        super(plugin,"shackle.name","#9696FF", Material.IRON_INGOT,"shackle","Shackle","shackle.lore");
+        super(plugin,"shackle.name","#9696FF", Material.NETHER_BRICK,"shackle","Shackle","shackle.lore");
     }
 
     @Override

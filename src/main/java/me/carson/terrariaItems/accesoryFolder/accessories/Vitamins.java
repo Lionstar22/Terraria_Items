@@ -19,7 +19,7 @@ import java.util.List;
 public class Vitamins extends Accessory{
 
     public Vitamins(Plugin plugin) {
-        super(plugin, "vitamins.name", "#FF9696", Material.SHORT_GRASS, "vitamins", "Vitamins", "vitamins.lore");
+        super(plugin, "vitamins.name", "#FF9696", Material.NETHER_BRICK, "vitamins", "Vitamins", "vitamins.lore");
     }
 
     @Override

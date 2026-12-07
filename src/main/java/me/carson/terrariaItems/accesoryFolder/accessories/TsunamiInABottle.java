@@ -22,7 +22,7 @@ import java.util.List;
 public class TsunamiInABottle extends Accessory{
 
     public TsunamiInABottle(Plugin plugin){
-        super(plugin,"tsunami_in_a_bottle.name","#9696FF", Material.FIREWORK_STAR,"tsunami_in_a_bottle","TsunamiInABottle","tsunami_in_a_bottle.lore");
+        super(plugin,"tsunami_in_a_bottle.name","#9696FF", Material.NETHER_BRICK,"tsunami_in_a_bottle","TsunamiInABottle","tsunami_in_a_bottle.lore");
     }
 
     @Override

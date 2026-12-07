@@ -20,7 +20,7 @@ import java.util.List;
 public class AncientChisel extends Accessory {
 
     public AncientChisel(Plugin plugin){
-        super(plugin,"ancient_chisel.name","#9696FF", Material.COPPER_INGOT,"ancient_chisel","AncientChisel","ancient_chisel.lore");
+        super(plugin,"ancient_chisel.name","#9696FF", Material.NETHER_BRICK,"ancient_chisel","AncientChisel","ancient_chisel.lore");
     }
 
     @Override

@@ -15,7 +15,7 @@ import java.util.List;
 public class SorcererEmblem extends Accessory{
 
     public SorcererEmblem(Plugin plugin){
-        super(plugin,"sorcerer_emblem.name","#FF9696", Material.GOLD_NUGGET,"sorcerer_emblem","SorcererEmblem","sorcerer_emblem.lore");
+        super(plugin,"sorcerer_emblem.name","#FF9696", Material.NETHER_BRICK,"sorcerer_emblem","SorcererEmblem","sorcerer_emblem.lore");
     }
 
     @Override

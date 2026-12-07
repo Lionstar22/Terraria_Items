@@ -12,7 +12,7 @@ import org.bukkit.plugin.Plugin;
 public class CloudInABottle extends Accessory implements Listener {
 
     public CloudInABottle(Plugin plugin){
-        super(plugin,"cloud_in_a_bottle.name","#9696FF",Material.FIREWORK_STAR,"cloud_in_a_bottle","CloudInABottle","cloud_in_a_bottle.lore");
+        super(plugin,"cloud_in_a_bottle.name","#9696FF",Material.NETHER_BRICK,"cloud_in_a_bottle","CloudInABottle","cloud_in_a_bottle.lore");
     }
 
     @Override

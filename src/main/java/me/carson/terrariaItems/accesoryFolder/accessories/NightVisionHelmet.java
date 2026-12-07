@@ -17,7 +17,7 @@ import java.util.List;
 public class NightVisionHelmet extends Accessory {
 
     public NightVisionHelmet(Plugin plugin){
-        super(plugin,"night_vision_helmet.name","#96FF96", Material.GHAST_TEAR,"night_vision_helmet","NightVisionHelmet","night_vision_helmet.lore");
+        super(plugin,"night_vision_helmet.name","#96FF96", Material.NETHER_BRICK,"night_vision_helmet","NightVisionHelmet","night_vision_helmet.lore");
     }
 
     @Override

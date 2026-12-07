@@ -15,7 +15,7 @@ import java.util.List;
 public class LuckyHorseshoe extends Accessory{
 
     public LuckyHorseshoe(Plugin plugin){
-        super(plugin,"lucky_horseshoe.name","#9696FF",Material.GOLD_BLOCK,"lucky_horseshoe","LuckyHorseshoe","lucky_horseshoe.lore");
+        super(plugin,"lucky_horseshoe.name","#9696FF",Material.NETHER_BRICK,"lucky_horseshoe","LuckyHorseshoe","lucky_horseshoe.lore");
     }
 
     @Override

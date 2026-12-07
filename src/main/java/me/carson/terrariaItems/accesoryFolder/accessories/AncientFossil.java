@@ -23,7 +23,7 @@ import java.util.List;
 public class AncientFossil extends Accessory implements Listener {
 
     public AncientFossil(Plugin plugin){
-        super(plugin,"ancient_fossil.name","#9696FF", Material.COPPER_INGOT,"ancient_fossil","AncientFossil","ancient_fossil.lore");
+        super(plugin,"ancient_fossil.name","#9696FF", Material.NETHER_BRICK,"ancient_fossil","AncientFossil","ancient_fossil.lore");
     }
 
     @Override

@@ -22,7 +22,7 @@ import java.util.List;
 public class RedBalloon extends Accessory implements Listener {
 
     public RedBalloon(Plugin plugin){
-        super(plugin,"shiny_red_balloon.name","#9696FF", Material.RED_WOOL,"shiny_red_balloon","RedBalloon","shiny_red_balloon.lore");
+        super(plugin,"shiny_red_balloon.name","#9696FF", Material.NETHER_BRICK,"shiny_red_balloon","RedBalloon","shiny_red_balloon.lore");
     }
 
     @Override

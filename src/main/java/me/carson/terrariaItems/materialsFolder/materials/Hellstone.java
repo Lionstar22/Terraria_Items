@@ -11,7 +11,7 @@ import java.util.List;
 public class Hellstone extends Material {
 
     public Hellstone(Plugin plugin) {
-        super(plugin,"hellstone.name","#96FF96", org.bukkit.Material.MAGMA_BLOCK,"hellstone","Hellstone","hellstone.lore");
+        super(plugin,"hellstone.name","#96FF96", org.bukkit.Material.BRICK,"hellstone","Hellstone","hellstone.lore");
     }
 
     public static ItemStack getItem(Plugin plugin) {

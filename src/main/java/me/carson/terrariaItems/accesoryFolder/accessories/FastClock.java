@@ -19,7 +19,7 @@ import java.util.List;
 public class FastClock extends Accessory{
 
     public FastClock(Plugin plugin){
-        super(plugin,"fast_clock.name","#FF9696", Material.SUGAR,"fast_clock","FastClock","fast_clock.lore");
+        super(plugin,"fast_clock.name","#FF9696", Material.NETHER_BRICK,"fast_clock","FastClock","fast_clock.lore");
     }
 
     @Override

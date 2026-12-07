@@ -11,7 +11,7 @@ import java.util.List;
 public class Ruby extends Material {
 
     public Ruby(Plugin plugin) {
-        super(plugin,"ruby.name","#FFFFFF", org.bukkit.Material.DIAMOND,"ruby","Ruby","ruby.lore");
+        super(plugin,"ruby.name","#FFFFFF", org.bukkit.Material.BRICK,"ruby","Ruby","ruby.lore");
     }
 
     public static ItemStack getItem(Plugin plugin) {

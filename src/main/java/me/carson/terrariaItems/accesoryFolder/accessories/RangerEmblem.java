@@ -24,7 +24,7 @@ import java.util.List;
 public class RangerEmblem extends Accessory{
 
     public RangerEmblem(Plugin plugin){
-        super(plugin,"ranger_emblem.name","#FF9696", Material.GOLD_NUGGET,"ranger_emblem","RangerEmblem","ranger_emblem.lore");
+        super(plugin,"ranger_emblem.name","#FF9696", Material.NETHER_BRICK,"ranger_emblem","RangerEmblem","ranger_emblem.lore");
     }
 
     @Override

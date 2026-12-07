@@ -16,7 +16,7 @@ import org.bukkit.plugin.Plugin;
 public class ExtendoGrip extends Accessory  {
 
     public ExtendoGrip(Plugin plugin){
-        super(plugin,"extendo_grip.name","#FFC896",Material.ARMS_UP_POTTERY_SHERD,"extendo_grip","ExtendoGrip","extendo_grip.lore");
+        super(plugin,"extendo_grip.name","#FFC896",Material.NETHER_BRICK,"extendo_grip","ExtendoGrip","extendo_grip.lore");
     }
 
     @Override

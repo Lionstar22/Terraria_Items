@@ -15,7 +15,7 @@ import java.util.List;
 public class WarriorEmblem extends Accessory {
 
     public WarriorEmblem(Plugin plugin){
-        super(plugin,"warrior_emblem.name","#FF9696", Material.GOLD_NUGGET,"warrior_emblem","WarriorEmblem","warrior_emblem.lore");
+        super(plugin,"warrior_emblem.name","#FF9696", Material.NETHER_BRICK,"warrior_emblem","WarriorEmblem","warrior_emblem.lore");
     }
 
     @Override

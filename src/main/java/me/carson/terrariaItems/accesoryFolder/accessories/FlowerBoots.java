@@ -12,7 +12,7 @@ import org.bukkit.plugin.Plugin;
 public class FlowerBoots extends Accessory  {
 
     public FlowerBoots(Plugin plugin){
-        super(plugin,"flower_boots.name","#96FF0A",Material.EXPLORER_POTTERY_SHERD,"aglet","flower_boots","flower_boots.lore");
+        super(plugin,"flower_boots.name","#96FF0A",Material.NETHER_BRICK,"aglet","flower_boots","flower_boots.lore");
     }
 
     @Override

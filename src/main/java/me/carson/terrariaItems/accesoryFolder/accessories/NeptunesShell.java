@@ -16,7 +16,7 @@ import java.util.List;
 
 public class NeptunesShell extends Accessory {
     public NeptunesShell(Plugin plugin){
-        super(plugin,"neptunes_shell.name","#FF96FF", Material.DEAD_FIRE_CORAL,"neptunes_shell","NeptunesShell","neptunes_shell.lore");
+        super(plugin,"neptunes_shell.name","#FF96FF", Material.NETHER_BRICK,"neptunes_shell","NeptunesShell","neptunes_shell.lore");
     }
 
     @Override

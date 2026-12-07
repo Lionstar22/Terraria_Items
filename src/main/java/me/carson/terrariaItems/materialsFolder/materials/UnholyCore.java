@@ -7,7 +7,7 @@ import org.bukkit.plugin.Plugin;
 public class UnholyCore extends Material {
 
     public UnholyCore(Plugin plugin) {
-        super(plugin,"unholy_core.name","#FF96FF", org.bukkit.Material.POPPED_CHORUS_FRUIT,"unholy_core","UnholyCore","unholy_core.lore");
+        super(plugin,"unholy_core.name","#FF96FF", org.bukkit.Material.BRICK,"unholy_core","UnholyCore","unholy_core.lore");
     }
 
     public static ItemStack getItem(Plugin plugin) {

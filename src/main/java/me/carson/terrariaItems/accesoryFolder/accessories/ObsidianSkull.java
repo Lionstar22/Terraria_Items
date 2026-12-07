@@ -22,7 +22,7 @@ import java.util.List;
 public class ObsidianSkull extends Accessory implements Listener {
 
     public ObsidianSkull(Plugin plugin){
-        super(plugin,"obsidian_skull.name","#96FF96", Material.OBSIDIAN,"obsidian_skull","ObsidianSkull","obsidian_skull.lore");
+        super(plugin,"obsidian_skull.name","#96FF96", Material.NETHER_BRICK,"obsidian_skull","ObsidianSkull","obsidian_skull.lore");
     }
 
     @Override

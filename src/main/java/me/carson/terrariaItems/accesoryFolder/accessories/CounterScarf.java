@@ -13,7 +13,7 @@ import org.bukkit.plugin.Plugin;
 public class CounterScarf extends Accessory implements Listener {
 
     public CounterScarf(Plugin plugin){
-        super(plugin,"counter_scarf.name","#FFC896", Material.RED_WOOL,"counter_scarf","CounterScarf","counter_scarf.lore");
+        super(plugin,"counter_scarf.name","#FFC896", Material.RED_DYE,"counter_scarf","CounterScarf","counter_scarf.lore");
     }
 
     @Override
@@ -28,9 +28,9 @@ public class CounterScarf extends Accessory implements Listener {
 
     @Override
     public void onPlayerHit(Player player, EntityDamageEvent event) {
-        if(!player.hasCooldown(Material.RED_WOOL)){
+        if(!player.hasCooldown(Material.RED_DYE)){
             if (COUNTERSCARF_CAUSES.contains(event.getCause())){
-                player.setCooldown(Material.RED_WOOL,600);
+                player.setCooldown(Material.RED_DYE,600);
                 event.setCancelled(true);
             }
         }

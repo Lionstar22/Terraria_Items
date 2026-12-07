@@ -11,7 +11,7 @@ import java.util.List;
 public class FrostCore extends Material {
 
     public FrostCore(Plugin plugin) {
-        super(plugin,"frost_core.name","#FF96FF", org.bukkit.Material.DIAMOND,"frost_core","FrostCore","frost_core.lore");
+        super(plugin,"frost_core.name","#FF96FF", org.bukkit.Material.BRICK,"frost_core","FrostCore","frost_core.lore");
     }
 
     public static ItemStack getItem(Plugin plugin) {

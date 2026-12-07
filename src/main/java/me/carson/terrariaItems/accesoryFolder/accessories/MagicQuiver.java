@@ -11,7 +11,7 @@ import org.bukkit.plugin.Plugin;
 public class MagicQuiver extends Accessory {
 
     public MagicQuiver(Plugin plugin){
-        super(plugin,"magic_quiver.name","#FF9696", Material.GOLD_NUGGET,"magic_quiver","MagicQuiver","magic_quiver.lore");
+        super(plugin,"magic_quiver.name","#FF9696", Material.NETHER_BRICK,"magic_quiver","MagicQuiver","magic_quiver.lore");
     }
 
     @Override

@@ -17,7 +17,7 @@ import java.util.List;
 public class AnkletOfTheWind extends Accessory {
 
     public AnkletOfTheWind(Plugin plugin){
-        super(plugin,"anklet_of_the_wind.name","#FFC896", Material.COPPER_INGOT,"anklet_of_the_wind","AnkletOfTheWind","anklet_of_the_wind.lore");
+        super(plugin,"anklet_of_the_wind.name","#FFC896", Material.NETHER_BRICK,"anklet_of_the_wind","AnkletOfTheWind","anklet_of_the_wind.lore");
     }
 
     @Override

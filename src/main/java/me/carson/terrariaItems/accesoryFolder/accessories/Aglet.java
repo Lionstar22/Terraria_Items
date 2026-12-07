@@ -19,7 +19,7 @@ import java.util.List;
 public class Aglet extends Accessory  {
 
     public Aglet(Plugin plugin){
-        super(plugin,"aglet.name","#9696FF",Material.COPPER_INGOT,"aglet","Aglet","aglet.lore");
+        super(plugin,"aglet.name","#9696FF",Material.NETHER_BRICK,"aglet","Aglet","aglet.lore");
     }
 
     @Override

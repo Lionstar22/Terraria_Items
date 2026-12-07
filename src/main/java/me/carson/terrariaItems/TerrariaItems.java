@@ -35,8 +35,6 @@ import java.util.*;
 
 public final class TerrariaItems extends JavaPlugin{
 
-
-
     @Override
     public void onLoad() {
         PacketEvents.setAPI(SpigotPacketEventsBuilder.build(this));
@@ -90,6 +88,7 @@ public final class TerrariaItems extends JavaPlugin{
         new VillagerTradingListeners(this);
         new MobDeathListeners(this);
         new CustomCraftingListener(this);
+        new DatapackLootHandler(this);
 
         TICommand tiCommand = new TICommand(this);
         Objects.requireNonNull(getCommand("ti")).setExecutor(tiCommand);

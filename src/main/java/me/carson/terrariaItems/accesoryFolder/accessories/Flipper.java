@@ -17,7 +17,7 @@ import java.util.List;
 public class Flipper extends Accessory {
 
     public Flipper(Plugin plugin){
-        super(plugin,"flipper.name","#9696FF", Material.NAUTILUS_SHELL,"flipper","Flipper","flipper.lore");
+        super(plugin,"flipper.name","#9696FF", Material.NETHER_BRICK,"flipper","Flipper","flipper.lore");
     }
 
     @Override

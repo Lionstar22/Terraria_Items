@@ -24,7 +24,7 @@ import java.util.List;
 public class CobaltShield extends Accessory implements Listener {
 
     public CobaltShield(Plugin plugin){
-        super(plugin,"cobalt_shield.name","#96FF96", Material.LAPIS_LAZULI,"cobalt_shield","CobaltShield","cobalt_shield.lore");
+        super(plugin,"cobalt_shield.name","#96FF96", Material.NETHER_BRICK,"cobalt_shield","CobaltShield","cobalt_shield.lore");
     }
 
     @Override
