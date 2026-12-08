@@ -1,14 +1,11 @@
 package me.carson.terrariaItems.handlers;
 
-import me.carson.terrariaItems.accesoryFolder.accessories.AnkletOfTheWind;
-import me.carson.terrariaItems.accesoryFolder.accessories.FeralClaws;
-import me.carson.terrariaItems.accesoryFolder.accessories.LuckyHorseshoe;
-import me.carson.terrariaItems.accesoryFolder.accessories.RedBalloon;
+import me.carson.terrariaItems.accesoryFolder.accessories.*;
 import me.carson.terrariaItems.miscFolder.fishingRods.FiberglassFishingPole;
+import me.carson.terrariaItems.toolFolder.tools.MagicMirror;
 import me.carson.terrariaItems.weaponsFolder.weapons.gunFolder.guns.Boomstick;
 import me.carson.terrariaItems.weaponsFolder.weapons.meleeFolder.melee.Starfury;
 import org.bukkit.Bukkit;
-import org.bukkit.NamespacedKey;
 import org.bukkit.block.Container;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.Listener;
@@ -50,6 +47,17 @@ public class DatapackLootHandler implements Listener {
                     c.getInventory().setItem(13, FeralClaws.getItem(plugin));
                 } else {
                     c.getInventory().setItem(13, FiberglassFishingPole.getItem(plugin));
+                }
+            }
+            case "ti_pack:chests/underground_cabin" -> {
+                if(rand<0.25){
+                    c.getInventory().setItem(13, BandOfRegeneration.getItem(plugin));
+                } else if (rand<0.5) {
+                    c.getInventory().setItem(13, MagicMirror.getItem(plugin));
+                } else if (rand<0.75) {
+                    c.getInventory().setItem(13, CloudInABottle.getItem(plugin));
+                } else {
+                    c.getInventory().setItem(13, LavaCharm.getItem(plugin));
                 }
             }
         }
