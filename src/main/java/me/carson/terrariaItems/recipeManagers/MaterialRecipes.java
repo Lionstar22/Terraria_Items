@@ -90,7 +90,7 @@ public class MaterialRecipes {
         FurnaceRecipe recipe = new FurnaceRecipe(
                 key,
                 bar, // Result
-                Material.MAGMA_BLOCK,                   // Ingredient (simple)
+                Material.BRICK,                   // Ingredient (simple)
                 0.35f,                               // XP
                 50                                  // Cook time (10s)
         );

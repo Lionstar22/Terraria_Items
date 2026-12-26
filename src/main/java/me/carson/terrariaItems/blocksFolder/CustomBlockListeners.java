@@ -14,13 +14,12 @@ import org.bukkit.event.EventHandler;
 import org.bukkit.event.Listener;
 import org.bukkit.event.block.BlockBreakEvent;
 import org.bukkit.event.block.BlockPlaceEvent;
-import org.bukkit.event.inventory.FurnaceStartSmeltEvent;
-import org.bukkit.event.inventory.InventoryOpenEvent;
-import org.bukkit.event.inventory.InventoryType;
+import org.bukkit.event.inventory.*;
 import org.bukkit.inventory.FurnaceInventory;
 import org.bukkit.inventory.Inventory;
 import org.bukkit.inventory.InventoryView;
 import org.bukkit.inventory.ItemStack;
+import org.bukkit.inventory.meta.ItemMeta;
 import org.bukkit.persistence.PersistentDataContainer;
 import org.bukkit.persistence.PersistentDataType;
 import org.bukkit.plugin.Plugin;
@@ -32,7 +31,7 @@ import java.util.Objects;
 public class CustomBlockListeners implements Listener {
 
     private final Plugin plugin;
-    private NamespacedKey customItemKey;
+    private final NamespacedKey customItemKey;
 
 
     public CustomBlockListeners(Plugin plugin){
@@ -92,24 +91,42 @@ public class CustomBlockListeners implements Listener {
         });
     }
 
+    private boolean isHellstone(ItemStack item) {
+        ItemMeta meta = item.getItemMeta();
+        return item.getType() == Material.BRICK && meta != null && "Hellstone".equals(meta.getPersistentDataContainer().get(customItemKey, PersistentDataType.STRING));
+    }
+
     @EventHandler
     public void onHellforgeSmeltStart(FurnaceStartSmeltEvent event) {
         Block block = event.getBlock();
-        if (block.getState() instanceof Furnace furnace) {
-            FurnaceInventory inv=furnace.getInventory();
-            ItemStack smelt=inv.getSmelting();
-            if(smelt==null){return;}
-            if(isHellforge(block)){
-                if((smelt.getType()== Material.MAGMA_BLOCK)&&(!smelt.hasItemMeta())){
-                    event.setTotalCookTime(2147483647);
-                }else {
-                    event.setTotalCookTime(50);
-                }
-            }else {
-                if((smelt.getType()==Material.MAGMA_BLOCK)){
-                    event.setTotalCookTime(2147483647);
-                }
-            }
+        ItemStack smelt = event.getSource();
+        boolean hellforge = isHellforge(block);
+
+        if (smelt.getType() == Material.BRICK && !(hellforge && isHellstone(smelt))) {
+            event.setTotalCookTime(2147483647);
+        } else if (hellforge) {
+            event.setTotalCookTime(50);
+        }
+    }
+
+    @EventHandler
+    public void onFurnaceBurn(FurnaceBurnEvent event) {
+        if (!(event.getBlock().getState() instanceof Furnace furnace)) return;
+        ItemStack smelt = furnace.getInventory().getSmelting();
+        if (smelt == null || smelt.getType() != Material.BRICK) return;
+
+        if (!(isHellforge(event.getBlock()) && isHellstone(smelt))) {
+            event.setCancelled(true);
+        }
+    }
+
+    @EventHandler
+    public void onFurnaceSmelt(FurnaceSmeltEvent event) {
+        ItemStack source = event.getSource();
+        if (source.getType() != Material.BRICK) return;
+
+        if (!(isHellforge(event.getBlock()) && isHellstone(source))) {
+            event.setCancelled(true);
         }
     }
 

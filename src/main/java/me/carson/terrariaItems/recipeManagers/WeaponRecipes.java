@@ -99,6 +99,20 @@ public class WeaponRecipes {
         registerNightsEdgeRecipe();
         registerRainbowRodRecipe();
         registerFlamingMaceRecipe();
+        //registerTrueNightsEdgeRecipe();
+    }
+
+    private void registerTrueNightsEdgeRecipe(){
+        ItemStack item= TrueNightsEdge.getItem(plugin);
+        NamespacedKey key = new NamespacedKey(plugin, "hm_TrueNightsEdge");
+        ShapedRecipe recipe = new ShapedRecipe(key, item);
+        recipe.shape("M M","FNF","S S");
+        recipe.setIngredient('M',new RecipeChoice.ExactChoice(SoulOfMight.getItem(plugin)));
+        recipe.setIngredient('F',new RecipeChoice.ExactChoice(SoulOfFright.getItem(plugin)));
+        recipe.setIngredient('S',new RecipeChoice.ExactChoice(SoulOfSight.getItem(plugin)));
+        recipe.setIngredient('N',new RecipeChoice.ExactChoice(NightsEdge.getItem(plugin)));
+        recipe.setCategory(CraftingBookCategory.EQUIPMENT);
+        recipeManager.register(recipe);
     }
 
     private void registerFlamingMaceRecipe(){

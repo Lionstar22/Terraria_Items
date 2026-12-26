@@ -542,3 +542,8 @@ mace:
   lore:
     - "&7Can be upgraded with torches"
     - "&74 Melee Damage"
+true_nights_edge:
+  name: "True Night's Edge"
+  lore:
+    - "&720 Melee damage"
+    - "&7+1 Range"
