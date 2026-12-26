@@ -93,11 +93,11 @@ public class PlayerDamageHandler implements Listener {
 
     public void spawnCritEffect(Location location){
         location.getWorld().spawnParticle(
-                Particle.WAX_ON,   // particle type
-                location,         // center location
-                10,               // count
-                0.3, 0.3, 0.3,   // offset X, Y, Z (spread radius)
-                0.01              // extra (speed for most particles)
+                Particle.WAX_ON,
+                location,
+                10,
+                0.3, 0.3, 0.3,
+                0.01
         );
     }
 

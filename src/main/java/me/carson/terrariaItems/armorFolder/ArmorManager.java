@@ -206,7 +206,7 @@ public class ArmorManager implements Listener {
             if(armorSet==null){return;}
             switch (armorSet){
                 case "frost_armor" -> {
-                    debuffManager.getDebuff("Frostbite").applyDebuff((LivingEntity) event.getEntity(),100);
+                    debuffManager.getDebuff("Frostbite").applyDebuff((LivingEntity) event.getEntity(),60);
                 }
                 default -> {
                     return;
