@@ -99,7 +99,30 @@ public class WeaponRecipes {
         registerNightsEdgeRecipe();
         registerRainbowRodRecipe();
         registerFlamingMaceRecipe();
-        //registerTrueNightsEdgeRecipe();
+        registerTrueNightsEdgeRecipe();
+        registerEnchantedBoomerangRecipe();
+        registerFlamarangRecipe();
+    }
+
+    private void registerFlamarangRecipe(){
+        ItemStack item= Flamarang.getItem(plugin);
+        NamespacedKey key = new NamespacedKey(plugin, "pre_Flamarang");
+        ShapelessRecipe recipe = new ShapelessRecipe(key, item);
+        recipe.addIngredient(new RecipeChoice.ExactChoice(EnchantedBoomerang.getItem(plugin)));
+        recipe.addIngredient(new RecipeChoice.ExactChoice(HellstoneBar.getItem(plugin)));
+        recipe.setCategory(CraftingBookCategory.EQUIPMENT);
+        recipeManager.register(recipe);
+    }
+
+    private void registerEnchantedBoomerangRecipe(){
+        ItemStack item= EnchantedBoomerang.getItem(plugin);
+        NamespacedKey key = new NamespacedKey(plugin, "pre_EnchantedBoomerang");
+        ShapedRecipe recipe = new ShapedRecipe(key, item);
+        recipe.shape(" F ","FBF"," F ");
+        recipe.setIngredient('F',new RecipeChoice.ExactChoice(FallenStar.getItem(plugin)));
+        recipe.setIngredient('B',new RecipeChoice.ExactChoice(WoodenBoomerang.getItem(plugin)));
+        recipe.setCategory(CraftingBookCategory.EQUIPMENT);
+        recipeManager.register(recipe);
     }
 
     private void registerTrueNightsEdgeRecipe(){

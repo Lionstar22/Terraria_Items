@@ -36,7 +36,7 @@ public class HallowedMask extends Armor{
     public void deactivateArmorEffect(Player player) {
         playerInstance.subtractBonusMelee(player.getUniqueId(),0.1);
         playerInstance.subtractCritChance(player.getUniqueId(),0.1);
-        player.getAttribute(Attribute.ATTACK_SPEED).removeModifier(new AttributeModifier(new NamespacedKey(plugin,"feral_claws_attack_speed"),0.2, AttributeModifier.Operation.ADD_NUMBER, EquipmentSlotGroup.ANY));
+        player.getAttribute(Attribute.ATTACK_SPEED).removeModifier(new AttributeModifier(new NamespacedKey(plugin,"hallowed_mask_attack_speed"),0.2, AttributeModifier.Operation.ADD_NUMBER, EquipmentSlotGroup.ANY));
     }
 
     public static ItemStack getItem(Plugin plugin) {

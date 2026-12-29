@@ -70,6 +70,7 @@ public abstract class Projectile implements Listener {
         item.setItemMeta(meta);
 
         proj.setItemStack(item);
+        proj.setItemDisplayTransform(ItemDisplay.ItemDisplayTransform.HEAD);
         NamespacedKey key = new NamespacedKey(plugin, id);
         proj.getPersistentDataContainer().set(key, PersistentDataType.INTEGER,1);
         proj.setInterpolationDuration(0);

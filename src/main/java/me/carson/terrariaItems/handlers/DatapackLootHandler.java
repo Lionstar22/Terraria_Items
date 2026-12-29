@@ -24,6 +24,7 @@ import org.bukkit.event.world.LootGenerateEvent;
 import org.bukkit.inventory.Inventory;
 import org.bukkit.inventory.ItemStack;
 import org.bukkit.inventory.meta.PotionMeta;
+import org.bukkit.material.Wood;
 import org.bukkit.plugin.Plugin;
 import org.bukkit.potion.PotionType;
 
@@ -71,7 +72,7 @@ public class DatapackLootHandler implements Listener {
         dungeonSecondary.addAll(Set.of(ShadowKey.getItem(plugin)));
         netherPotions.addAll(Set.of(TitanPotion.getItem(plugin), MagicPowerPotion.getItem(plugin),fireRes,featherFall,invis));
         shadowPrimary.addAll(Set.of(Flamelash.getItem(plugin), HellwingBow.getItem(plugin), FlowerOfFire.getItem(plugin), Sunfury.getItem(plugin)));
-        surfacePrimary.addAll(Set.of(Aglet.getItem(plugin), Blowpipe.getItem(plugin), WandOfSparking.getItem(plugin)));
+        surfacePrimary.addAll(Set.of(Aglet.getItem(plugin), Blowpipe.getItem(plugin), WandOfSparking.getItem(plugin), WoodenBoomerang.getItem(plugin)));
         pyramidPrimary.addAll(Set.of(SandstormInABottle.getItem(plugin)));
 
         Bukkit.getPluginManager().registerEvents(this, plugin);

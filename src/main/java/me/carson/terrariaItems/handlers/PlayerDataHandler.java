@@ -144,14 +144,14 @@ public class PlayerDataHandler implements Listener {
         UUID id =player.getUniqueId();
         player.sendMessage("§lPlayer Stats: ");
         player.sendMessage("§bMax Mana: "+(getMaxMana(id)+getExtraMana(id)));
-        player.sendMessage("§6Crit Chance: "+getCritChance(id));
+        player.sendMessage("§6Crit Chance: "+String.format("%.2f", getCritChance(id)));
         player.sendMessage("§5Max Stealth: "+getMaxStealth(id));
-        player.sendMessage("§4Bonus Damage: "+getBonusDamage(id));
-        player.sendMessage("Bonus Melee Damage: "+getBonusMelee(id));
-        player.sendMessage("Bonus Ranged Damage: "+getBonusRanged(id));
-        player.sendMessage("Bonus Magic Damage: "+getBonusMagic(id));
-        player.sendMessage("Bonus Rogue Damage: "+getBonusRogue(id));
-        player.sendMessage("§7Damage Reduction: "+getDamageReduction(id));
+        player.sendMessage("§4Bonus Damage: "+String.format("%.2f", getBonusDamage(id)));
+        player.sendMessage("Bonus Melee Damage: "+String.format("%.2f", getBonusMelee(id)));
+        player.sendMessage("Bonus Ranged Damage: "+String.format("%.2f", getBonusRanged(id)));
+        player.sendMessage("Bonus Magic Damage: "+String.format("%.2f", getBonusMagic(id)));
+        player.sendMessage("Bonus Rogue Damage: "+String.format("%.2f", getBonusRogue(id)));
+        player.sendMessage("§7Damage Reduction: "+String.format("%.2f", getDamageReduction(id)));
     }
 
     public void save() {

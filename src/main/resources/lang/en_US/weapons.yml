@@ -545,5 +545,17 @@ mace:
 true_nights_edge:
   name: "True Night's Edge"
   lore:
-    - "&720 Melee damage"
+    - "&720 Melee Damage"
     - "&7+1 Range"
+wooden_boomerang:
+  name: "Wooden Boomerang"
+  lore:
+    - "&74 Melee Damage"
+enchanted_boomerang:
+  name: "Enchanted Boomerang"
+  lore:
+    - "&76 Melee Damage"
+flamarang:
+  name: "Flamarang"
+  lore:
+    - "&79 Melee Damage"
