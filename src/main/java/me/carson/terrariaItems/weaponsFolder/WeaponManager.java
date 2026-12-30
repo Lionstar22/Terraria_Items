@@ -128,6 +128,7 @@ public class WeaponManager implements Listener {
         weaponList.put("WoodenBoomerang",new WoodenBoomerang(plugin));
         weaponList.put("EnchantedBoomerang",new EnchantedBoomerang(plugin));
         weaponList.put("Flamarang",new Flamarang(plugin));
+        weaponList.put("LightDisc",new LightDisc(plugin));
 
         itemRegistry.addFromWeapon(weaponList);
         Bukkit.getPluginManager().registerEvents(this, plugin);

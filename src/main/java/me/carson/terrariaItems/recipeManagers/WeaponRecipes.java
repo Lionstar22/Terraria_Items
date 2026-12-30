@@ -102,6 +102,19 @@ public class WeaponRecipes {
         registerTrueNightsEdgeRecipe();
         registerEnchantedBoomerangRecipe();
         registerFlamarangRecipe();
+        registerLightDiscRecipe();
+    }
+
+    private void registerLightDiscRecipe(){
+        ItemStack item= LightDisc.getItem(plugin);
+        NamespacedKey key = new NamespacedKey(plugin, "hm_LightDisc");
+        ShapedRecipe recipe = new ShapedRecipe(key, item);
+        recipe.shape("SHS","HLH","SHS");
+        recipe.setIngredient('S',new RecipeChoice.ExactChoice(SoulOfMight.getItem(plugin)));
+        recipe.setIngredient('H',new RecipeChoice.ExactChoice(HallowedBar.getItem(plugin)));
+        recipe.setIngredient('L',new RecipeChoice.ExactChoice(SoulOfLight.getItem(plugin)));
+        recipe.setCategory(CraftingBookCategory.EQUIPMENT);
+        recipeManager.register(recipe);
     }
 
     private void registerFlamarangRecipe(){

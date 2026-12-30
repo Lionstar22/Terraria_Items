@@ -8,6 +8,10 @@ import me.carson.terrariaItems.armorFolder.armors.desertProwlerArmor.DesertProwl
 import me.carson.terrariaItems.armorFolder.armors.desertProwlerArmor.DesertProwlerLeggings;
 import me.carson.terrariaItems.armorFolder.armors.desertProwlerArmor.DesertProwlerPants;
 import me.carson.terrariaItems.armorFolder.armors.desertProwlerArmor.DesertProwlerShirt;
+import me.carson.terrariaItems.armorFolder.armors.familiarSet.FamiliarLeggings;
+import me.carson.terrariaItems.armorFolder.armors.familiarSet.FamiliarPants;
+import me.carson.terrariaItems.armorFolder.armors.familiarSet.FamiliarShirt;
+import me.carson.terrariaItems.armorFolder.armors.familiarSet.FamiliarWig;
 import me.carson.terrariaItems.armorFolder.armors.forbiddenArmor.*;
 import me.carson.terrariaItems.armorFolder.armors.frostArmor.FrostBoots;
 import me.carson.terrariaItems.armorFolder.armors.frostArmor.FrostBreastplate;
@@ -136,7 +140,10 @@ public class ArmorManager implements Listener {
         armorList.put("MolluskShelleggings",new MolluskShelleggings(plugin));
         armorList.put("MolluskBoots",new MolluskBoots(plugin));
         armorList.put("MolluskElytra",new MolluskElytra(plugin));
-
+        armorList.put("FamiliarLeggings",new FamiliarLeggings(plugin));
+        armorList.put("FamiliarPants",new FamiliarPants(plugin));
+        armorList.put("FamiliarShirt",new FamiliarShirt(plugin));
+        armorList.put("FamiliarWig",new FamiliarWig(plugin));
 
         itemRegistry.addFromArmor(armorList);
         Bukkit.getPluginManager().registerEvents(this, plugin);

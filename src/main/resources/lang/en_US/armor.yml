@@ -342,3 +342,19 @@ mollusk_elytra:
     - "&7Increased speed in water"
     - "&7Decreased speed on land"
     - "&7+4 Armor"
+familiar_wig:
+  name: "Familiar Wig"
+  lore:
+    - "&7"
+familiar_shirt:
+  name: "Familiar Shirt"
+  lore:
+    - "&7"
+familiar_leggings:
+  name: "Familiar Leggings"
+  lore:
+    - "&7"
+familiar_pants:
+  name: "Familiar Pants"
+  lore:
+    - "&7"

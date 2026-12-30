@@ -559,3 +559,8 @@ flamarang:
   name: "Flamarang"
   lore:
     - "&79 Melee Damage"
+light_disc:
+  name: "Light Disc"
+  lore:
+    - "&7Greetings, programs!"
+    - "&712 Melee Damage"

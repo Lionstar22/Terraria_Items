@@ -4,6 +4,10 @@ import me.carson.terrariaItems.armorFolder.armors.desertProwlerArmor.DesertProwl
 import me.carson.terrariaItems.armorFolder.armors.desertProwlerArmor.DesertProwlerLeggings;
 import me.carson.terrariaItems.armorFolder.armors.desertProwlerArmor.DesertProwlerPants;
 import me.carson.terrariaItems.armorFolder.armors.desertProwlerArmor.DesertProwlerShirt;
+import me.carson.terrariaItems.armorFolder.armors.familiarSet.FamiliarLeggings;
+import me.carson.terrariaItems.armorFolder.armors.familiarSet.FamiliarPants;
+import me.carson.terrariaItems.armorFolder.armors.familiarSet.FamiliarShirt;
+import me.carson.terrariaItems.armorFolder.armors.familiarSet.FamiliarWig;
 import me.carson.terrariaItems.armorFolder.armors.forbiddenArmor.*;
 import me.carson.terrariaItems.armorFolder.armors.frostArmor.*;
 import me.carson.terrariaItems.armorFolder.armors.jungleArmor.JungleHat;
@@ -30,6 +34,7 @@ import me.carson.terrariaItems.armorFolder.armors.shadowArmor.*;
 import org.bukkit.Bukkit;
 import org.bukkit.Material;
 import org.bukkit.NamespacedKey;
+import org.bukkit.Tag;
 import org.bukkit.inventory.ItemStack;
 import org.bukkit.inventory.RecipeChoice;
 import org.bukkit.inventory.ShapedRecipe;
@@ -103,6 +108,50 @@ public class ArmorRecipes{
         registerMolluskBootsRecipe();
         registerMolluskElytraRecipe();
         registerUmbraphileElytraRecipe();
+        registerFamiliarPantsRecipe();
+        registerFamiliarLeggingsRecipe();
+        registerFamiliarShirtRecipe();
+        registerFamiliarWigRecipe();
+    }
+
+    private void registerFamiliarPantsRecipe(){
+        ItemStack item= FamiliarPants.getItem(plugin);
+        NamespacedKey key = new NamespacedKey(plugin, "pre_FamiliarPants");
+        ShapedRecipe recipe = new ShapedRecipe(key, item);
+        recipe.shape("W W","W W","   ");
+        recipe.setIngredient('W', new RecipeChoice.MaterialChoice(Tag.WOOL));
+        recipe.setCategory(CraftingBookCategory.EQUIPMENT);
+        recipeManager.register(recipe);
+    }
+
+    private void registerFamiliarLeggingsRecipe(){
+        ItemStack item= FamiliarLeggings.getItem(plugin);
+        NamespacedKey key = new NamespacedKey(plugin, "pre_FamiliarLeggings");
+        ShapedRecipe recipe = new ShapedRecipe(key, item);
+        recipe.shape("WWW","W W","W W");
+        recipe.setIngredient('W', new RecipeChoice.MaterialChoice(Tag.WOOL));
+        recipe.setCategory(CraftingBookCategory.EQUIPMENT);
+        recipeManager.register(recipe);
+    }
+
+    private void registerFamiliarShirtRecipe(){
+        ItemStack item= FamiliarShirt.getItem(plugin);
+        NamespacedKey key = new NamespacedKey(plugin, "pre_FamiliarShirt");
+        ShapedRecipe recipe = new ShapedRecipe(key, item);
+        recipe.shape("W W","WWW","WWW");
+        recipe.setIngredient('W', new RecipeChoice.MaterialChoice(Tag.WOOL));
+        recipe.setCategory(CraftingBookCategory.EQUIPMENT);
+        recipeManager.register(recipe);
+    }
+
+    private void registerFamiliarWigRecipe(){
+        ItemStack item= FamiliarWig.getItem(plugin);
+        NamespacedKey key = new NamespacedKey(plugin, "pre_FamiliarWig");
+        ShapedRecipe recipe = new ShapedRecipe(key, item);
+        recipe.shape("WWW","W W","   ");
+        recipe.setIngredient('W', new RecipeChoice.MaterialChoice(Tag.WOOL));
+        recipe.setCategory(CraftingBookCategory.EQUIPMENT);
+        recipeManager.register(recipe);
     }
 
     private void registerMolluskElytraRecipe(){
