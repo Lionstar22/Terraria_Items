@@ -338,3 +338,19 @@ mollusk_elytra:
     - "&7水中速度提升"
     - "&7陆地速度降低"
     - "&7+4 护甲"
+familiar_wig:
+  name: "熟悉的假发"
+  lore:
+    - "&7"
+familiar_shirt:
+  name: "熟悉的衬衫"
+  lore:
+    - "&7"
+familiar_leggings:
+  name: "熟悉的紧身裤"
+  lore:
+    - "&7"
+familiar_pants:
+  name: "熟悉的裤子"
+  lore:
+    - "&7"

@@ -182,3 +182,7 @@ monster_lasagna:
   lore:
     - "&7吃起来像毛发和肉配面条"
     - "&9所有属性中等提升 (8:00)"
+living_wood_wand:
+  name: "活木魔杖"
+  lore:
+    - "&7可剥除或恢复原木的树皮"

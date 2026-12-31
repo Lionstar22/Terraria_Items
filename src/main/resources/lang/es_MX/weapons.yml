@@ -200,7 +200,7 @@ excalibur:
   name: "Excalibur"
   lore:
     - "&7La espada sagrada de la leyenda"
-    - "&725 de Daño, +1 Alcance"
+    - "&722 de Daño, +1 Alcance"
 falcon_blade:
   name: "Hoja del Halcón"
   lore:
@@ -542,3 +542,25 @@ mace:
   lore:
     - "&7Se puede mejorar con antorchas"
     - "&74 de Daño Cuerpo a Cuerpo"
+true_nights_edge:
+  name: "True Night's Edge"
+  lore:
+    - "&720 de daño cuerpo a cuerpo"
+    - "&7+1 de alcance"
+wooden_boomerang:
+  name: "Bumerán de madera"
+  lore:
+    - "&74 de daño cuerpo a cuerpo"
+enchanted_boomerang:
+  name: "Bumerán encantado"
+  lore:
+    - "&76 de daño cuerpo a cuerpo"
+flamarang:
+  name: "Flamarang"
+  lore:
+    - "&79 de daño cuerpo a cuerpo"
+light_disc:
+  name: "Disco de luz"
+  lore:
+    - "&7¡Saludos, programas!"
+    - "&712 de daño cuerpo a cuerpo"

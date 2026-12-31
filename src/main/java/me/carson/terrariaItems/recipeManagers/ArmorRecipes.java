@@ -119,7 +119,7 @@ public class ArmorRecipes{
         NamespacedKey key = new NamespacedKey(plugin, "pre_FamiliarPants");
         ShapedRecipe recipe = new ShapedRecipe(key, item);
         recipe.shape("W W","W W","   ");
-        recipe.setIngredient('W', new RecipeChoice.MaterialChoice(Tag.WOOL));
+        recipe.setIngredient('W', new RecipeChoice.ExactChoice(new ItemStack(Material.WHITE_WOOL)));
         recipe.setCategory(CraftingBookCategory.EQUIPMENT);
         recipeManager.register(recipe);
     }
@@ -129,7 +129,7 @@ public class ArmorRecipes{
         NamespacedKey key = new NamespacedKey(plugin, "pre_FamiliarLeggings");
         ShapedRecipe recipe = new ShapedRecipe(key, item);
         recipe.shape("WWW","W W","W W");
-        recipe.setIngredient('W', new RecipeChoice.MaterialChoice(Tag.WOOL));
+        recipe.setIngredient('W', new RecipeChoice.ExactChoice(new ItemStack(Material.WHITE_WOOL)));
         recipe.setCategory(CraftingBookCategory.EQUIPMENT);
         recipeManager.register(recipe);
     }
@@ -139,7 +139,7 @@ public class ArmorRecipes{
         NamespacedKey key = new NamespacedKey(plugin, "pre_FamiliarShirt");
         ShapedRecipe recipe = new ShapedRecipe(key, item);
         recipe.shape("W W","WWW","WWW");
-        recipe.setIngredient('W', new RecipeChoice.MaterialChoice(Tag.WOOL));
+        recipe.setIngredient('W', new RecipeChoice.ExactChoice(new ItemStack(Material.WHITE_WOOL)));
         recipe.setCategory(CraftingBookCategory.EQUIPMENT);
         recipeManager.register(recipe);
     }
@@ -149,7 +149,7 @@ public class ArmorRecipes{
         NamespacedKey key = new NamespacedKey(plugin, "pre_FamiliarWig");
         ShapedRecipe recipe = new ShapedRecipe(key, item);
         recipe.shape("WWW","W W","   ");
-        recipe.setIngredient('W', new RecipeChoice.MaterialChoice(Tag.WOOL));
+        recipe.setIngredient('W', new RecipeChoice.ExactChoice(new ItemStack(Material.WHITE_WOOL)));
         recipe.setCategory(CraftingBookCategory.EQUIPMENT);
         recipeManager.register(recipe);
     }

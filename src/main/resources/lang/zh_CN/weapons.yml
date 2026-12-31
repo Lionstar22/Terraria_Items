@@ -200,7 +200,7 @@ excalibur:
   name: "王者之剑"
   lore:
     - "&7传说中的神圣之剑"
-    - "&725点伤害，+1范围"
+    - "&722点伤害，+1范围"
 falcon_blade:
   name: "猎鹰之刃"
   lore:
@@ -542,3 +542,25 @@ mace:
   lore:
     - "&7可用火把升级"
     - "&74 点近战伤害"
+true_nights_edge:
+  name: "真·永夜之刃"
+  lore:
+    - "&720 近战伤害"
+    - "&7+1 攻击距离"
+wooden_boomerang:
+  name: "木回旋镖"
+  lore:
+    - "&74 近战伤害"
+enchanted_boomerang:
+  name: "附魔回旋镖"
+  lore:
+    - "&76 近战伤害"
+flamarang:
+  name: "烈焰回旋镖"
+  lore:
+    - "&79 近战伤害"
+light_disc:
+  name: "光之圆盘"
+  lore:
+    - "&7向程序们问好！"
+    - "&712 近战伤害"

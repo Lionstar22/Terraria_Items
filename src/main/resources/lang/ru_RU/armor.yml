@@ -338,3 +338,19 @@ mollusk_elytra:
     - "&7Повышенная скорость в воде"
     - "&7Пониженная скорость на суше"
     - "&7+4 Брони"
+familiar_wig:
+  name: "Парик фамильяра"
+  lore:
+    - "&7"
+familiar_shirt:
+  name: "Рубашка фамильяра"
+  lore:
+    - "&7"
+familiar_leggings:
+  name: "Леггинсы фамильяра"
+  lore:
+    - "&7"
+familiar_pants:
+  name: "Брюки фамильяра"
+  lore:
+    - "&7"

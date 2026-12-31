@@ -338,3 +338,19 @@ mollusk_elytra:
     - "&7Mayor velocidad en el agua"
     - "&7Menor velocidad en tierra"
     - "&7+4 de Armadura"
+familiar_wig:
+  name: "Peluca de familiar"
+  lore:
+    - "&7"
+familiar_shirt:
+  name: "Camisa de familiar"
+  lore:
+    - "&7"
+familiar_leggings:
+  name: "Mallas de familiar"
+  lore:
+    - "&7"
+familiar_pants:
+  name: "Pantalones de familiar"
+  lore:
+    - "&7"

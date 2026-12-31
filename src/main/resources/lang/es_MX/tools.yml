@@ -182,3 +182,7 @@ monster_lasagna:
   lore:
     - "&7Sabe a pelos y carnes con fideos"
     - "&9Mejoras moderadas a todas las estadísticas (8:00)"
+living_wood_wand:
+  name: "Varita de madera viva"
+  lore:
+    - "&7Puede descortezar y volver a cubrir troncos"
